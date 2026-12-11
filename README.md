@@ -56,7 +56,7 @@ Every module must keep these inputs and outputs so the pieces fit together. Chan
 ## Team workflow
 
 - **GitHub is the source of truth.** Kaggle only runs the code. `/kaggle/working` is wiped when a session ends, so push before you stop.
-- **One branch per person:** `jayesh/pipeline`, `m2/chunkers`, `m3/ordering`, `m4/data-eval`.
+- **One branch per person:** `m1/pipeline`, `m2/chunkers`, `m3/ordering`, `m4/data-eval`.
 - **Edit only your own module files** to avoid conflicts.
 - **Merge into `main` through a pull request**, reviewed by one teammate.
 - **Test on 5 questions before a full run.** Stop the Kaggle session when done to save GPU hours.
@@ -66,7 +66,7 @@ Every module must keep these inputs and outputs so the pieces fit together. Chan
 
 | Member | Modules | Experiment |
 |---|---|---|
-| Jayesh (coordinator) | `generator.py`, `retrieval.py`, `context_builder.py`, `chunkers/fixed.py` | E1, SOTA comparison |
+| Member 1 | `generator.py`, `retrieval.py`, `context_builder.py`, `chunkers/fixed.py` | E1, SOTA comparison |
 | Member 2 | `chunkers/recursive.py`, `chunkers/semantic.py` | Chunk-size sweep |
 | Member 3 | `ordering.py`, `chunkers/parent_child.py` | E3 (our contribution) |
 | Member 4 | `data/`, `chunkers/structure.py`, `eval.py` | E2 main table |
