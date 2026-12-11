@@ -1,0 +1,9 @@
+transformers
+accelerate
+sentence-transformers
+faiss-cpu
+datasets
+nltk
+langchain-text-splitters
+pandas
+gradio

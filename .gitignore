@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+# large or downloaded files stay out of git
+data_cache/
+*.faiss
+*.npy
+*.pt
+*.bin
+*.jsonl.gz
+lost-in-the-middle/
