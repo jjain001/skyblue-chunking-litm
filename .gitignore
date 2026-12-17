@@ -10,3 +10,5 @@ data_cache/
 *.bin
 *.jsonl.gz
 lost-in-the-middle/
+# quick-check runs, not results
+results/*_test.csv
