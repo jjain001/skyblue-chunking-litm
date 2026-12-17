@@ -100,7 +100,7 @@ Every script saves after each setting and resumes on a re-run. Tests: `python -m
 
 | Member | Modules | Experiment |
 |---|---|---|
-| Jayesh Jain (M1, coordinator) | `generator.py`, `retrieval.py`, `context_builder.py`, `chunkers/fixed.py` | E1, SOTA comparison, confidence intervals, report |
+| Jayesh Jain (M1) | `generator.py`, `retrieval.py`, `context_builder.py`, `chunkers/fixed.py` | E1, SOTA comparison, confidence intervals, report |
 | Guneet Singh (M2) | `chunkers/recursive.py`, `chunkers/semantic.py`, sentence-based variant | Chunk-size sweep |
 | Prateek Anand (M3) | `chunkers/structure.py`, `ordering.py` | E3 (our contribution) |
 | Harsh Arora (M4) | `data/loaders.py`, `eval.py` | E2 main table, MultiHop-RAG recall |
