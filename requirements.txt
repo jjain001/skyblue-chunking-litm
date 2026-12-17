@@ -1,9 +1,9 @@
+# torch and numpy come preinstalled on Kaggle
 transformers
 accelerate
 sentence-transformers
 faiss-cpu
-datasets
-nltk
-langchain-text-splitters
 pandas
-gradio
+nltk
+matplotlib
+pytest
