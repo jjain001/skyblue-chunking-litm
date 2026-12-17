@@ -1,0 +1,1084 @@
+id,variant,evidence_rank,answer,acc,f1,n_docs
+78536da059b884d6ad04680baeb894895458055c,default,4,"Based on the provided documents, there are no explicit baseline results mentioned for speculation cue detection and scope resolution. However, the document does provide comparative results against previous work:
+
+- For speculation detection:
+  - On the BioScope Abstracts (BA) dataset, the baseline performance was 0.29 F1 points.",0,0.0317,7
+4944cd597b836b62616a4e37c045ce48de8c82ca,default,4,"The document evaluates the following transfer learning tasks:
+
+1. MR: Sentiment prediction for movie reviews snippets on a five star scale
+2. CR: Sentiment prediction of customer product reviews
+3. SUBJ: Subjectivity prediction of sentences from movie reviews and plot summaries
+4. MPQA: Phrase level opinion polarity",1,0.5946,7
+5913930ce597513299e4b630df5e5153f3618038,default,4,"Their adaptively sparse Transformer model improves interpretability compared to softmax transformers by allowing attention heads to dynamically adapt their sparsity patterns based on the context. Specifically, the model uses $\alpha$-entmax, a differentiable generalization of softmax that enables low-scoring words to receive precisely zero weight. This flexibility in sp",0,0.2034,7
+cd32a38e0f33b137ab590e1677e8fb073724df7f,default,4,"Based on the information provided, the paper explores the creation and use of artificial errors in English. There is no mention of exploring other languages.",1,0.087,7
+660284b0a21fe3801e64dc9e0e51da5400223fe3,default,4,"This approach, GM$\_$KL, compares favorably to other word sense disambiguation (WSD) approaches that employ word embeddings. Specifically, the document highlights that GM$\_$KL outperforms two other methods: w2g (single Gaussian model) and w2gm (mixture of Gaussian models",0,0.0833,7
+fff5c24dca92bc7d5435a2600e6764f039551787,default,4,"The StackExchange dataset was built by using questions with titles as source texts and user-assigned tags as target keyphrases. However, it was noted that StackExchange questions often contain less information compared to scientific publications, leading to fewer keyphrases per data point. Additionally, StackExchange uses a tag recommendation system that suggests",0,0.1639,8
+b1cf5739467ba90059add58d11b73d075a11ec86,default,4,"Based on the information provided, there is no explicit statement indicating that the results were reported only on English. The document mentions experiments on the CoNLL-2003 dataset, which includes English NER data, but does not explicitly state that results were reported only on English. The experiments also mention using the Wiki",0,0.0,8
+ee417fea65f9b1029455797671da0840c8c1abbe,default,4,"Based on the information provided, it seems that they do not primarily rely on off-the-shelf NLP systems to build their assistant. Instead, they seem to assemble their own datasets and components, which they then fine-tune using transfer learning techniques. Specifically, they mention re-implementing two central dialogue components in their",0,0.0,7
+52f9cd05d8312ae3c7a43689804bac63f7cac34b,default,4,"Based on the information provided in the documents, the authors do not explicitly hypothesize that humans' robustness to noise is due to their general knowledge. Instead, they suggest that their model, Knowledge Aided Reader (KAR), is more robust to noise compared to state-of-the-art MRC models, and attribute this",0,0.0,8
+bc730e4d964b6a66656078e2da130310142ab641,default,4,"Based on the provided documents, the classifiers used in the approach described are not explicitly named. However, the document mentions the use of a probabilistic model for expectation inference and micropost classification. Specifically, it states:
+
+""The proposed approach involves a probabilistic model that infers keyword expectation and trains the target model simultaneously.""",1,0.0889,7
+b8d0e4e0e820753ffc107c1847fe1dfd48883989,default,4,"Based on the information provided, the approach described uses adjacent entity mentions to construct feature vectors and subgraphs. Specifically, the document mentions:
+
+""Formally, we define the subgraph as: INLINEFORM0 , where INLINEFORM1 . For example (Figure FIGREF1 ), for entity England cricket team, the subgraph",0,0.0952,7
+dfca00be3284cc555a6a4eac4831471fb1f5875b,default,4,"The testing dataset consists of approximately 15 samples per term-sense pair, with an average of 14.56 samples and a median of 15 samples per term-sense pair.",0,0.2353,8
+7b4fb6da74e6bd1baea556788a02969134cf0800,default,4,"Based on the information provided in the documents, there is no explicit mention of training the model starting from a checkpoint. The focus is on proposing and evaluating new methods for pre-training, rather than fine-tuning from a previously trained model. Therefore, we cannot definitively conclude whether they train their model starting from a checkpoint based",1,0.0408,8
+41b70699514703820435b00efbc3aac4dd67560a,default,4,"The dataset described in the documents is about divorce proceedings, which is a typical yet complex field of civil cases.",1,0.1111,8
+7f207549c75f5c4388efc15ed28822672b845663,default,4,"Based on the information provided in the documents, the training time for SBERT varies depending on the model being fine-tuned. Specifically, it states:
+
+""In order to fine-tune BERT / RoBERTa, we create siamese and triplet networks to update the weights such that the produced sentence embeddings are semantically",0,0.0,7
+b6f15fb6279b82e34a5bf4828b7b5ddabfdf1d54,default,4,"Based on the information provided, the authors compare their approaches with several multilingual approaches:
+
+1. **Pivoting**: This is described as a strong baseline in the zero-shot scenario, where multilingual NMT systems often fail to beat it.
+2. **Multilingual NMT (MNMT)**: Specifically mentioned as",0,0.1395,7
+d9412dda3279729e95fcb35cbed09e61577a896e,default,4,"Based on the provided search results, specific evaluation metrics are not explicitly reported. The document mentions experimental results showing improvements over various baselines and other state-of-the-art models, but does not specify the exact metrics used for evaluation. Common metrics for tasks like judgment prediction could include accuracy, F1-score, precision, recall,",1,0.1538,8
+ceb767e33fde4b927e730f893db5ece947ffb0d8,default,4,"Based on the information provided, they labeled topics in the history of present illness (HPI) notes. Specifically, the document mentions:
+
+""We developed a classifier to label topics in the history of present illness (HPI) notes, including demographics, diagnosis history, and symptoms/signs, among others.""
+
+So the topics labeled",0,0.25,7
+6ecb69360449bb9915ac73c0a816c8ac479cbbfc,default,4,"Based on the provided documents, Macaw supports the following modalities:
+
+1. **Text**: This is a fundamental modality supported by Macaw.
+2. **Speech**: Macaw can handle speech inputs and outputs through online APIs like those provided by Google Cloud and Microsoft.
+3. **Link**: The system can generate",0,0.0851,7
+0a5ffe4697913a57fda1fd5a188cd5ed59bdc5c7,default,4,"The exploration covers 16 languages, which are:
+
+- Bulgarian
+- Croatian
+- Czech
+- Danish
+- English
+- French
+- German
+- Indonesian
+- Italian
+- Norwegian
+- Persian
+- Polish
+- Portuguese
+- Slovenian
+- Spanish
+- Swedish
+
+These languages are typ",1,0.7619,7
+ee2c9bc24d70daa0c87e38e0558e09ab97feb4f2,default,4,"Based on the information provided, it does not explicitly mention the use of active learning to create the dataset. Instead, the process involves collecting hypotheses through crowdsourced workers and then refining the dataset through human verification and annotation. Active learning typically refers to a scenario where the model selects the most informative samples to annotate, aiming to minimize",0,0.0,7
+0602a974a879e6eae223cdf048410b5a0111665e,default,4,"Based on the information provided, the approach described outperforms the following baseline approaches:
+
+1. K-means - A well-known data clustering algorithm implemented using the sklearn toolbox.
+2. LEM (Bayesian Modeling Approach for Open-Domain Event Extraction) - Treats an event as a latent variable and models the generation",1,0.1,8
+b14217978ad9c3c9b6b1ce393b1b5c6e7f49ecab,default,4,"Based on the information provided in the documents, the authors tested their conflict method on two tasks:
+
+1. **Quora Duplicate Question Pair Detection**: This is described as a pair-level classification task where the goal is to determine whether a pair of questions is duplicate or not. The dataset includes pairs of questions labeled as 1",1,0.2712,8
+867290103f762e1ddfa6f2ea30dd0a327f595182,default,4,"Based on the information provided in the documents, there is no specific mention of which Chinese datasets were used. The text discusses the performance of the models on English and Chinese, but does not detail the Chinese datasets utilized. More specific information about the Chinese datasets would be needed to answer this question accurately.",0,0.129,7
+5cc2daca2a84ddccba9cdd9449e51bb3f64b3dde,default,4,"Based on the information provided in the documents, no specific models were mentioned for the baseline results of the three NLP tasks: speech recognition, speech synthesis, and machine translation. The documents describe the processes and methods used to create the baselines, but do not specify the exact models employed. 
+
+For example, regarding speech",0,0.25,7
+9176d2ba1c638cdec334971c4c7f1bb959495a8e,default,4,"The document mentions four different domains: Book (B), DVDs (D), Electronics (E), and Kitchen (K). These are described as the source domains, and the target domain is not specified in the provided context. However, the document discusses cross-domain sentiment classification tasks, suggesting that the target domain is one of these",0,0.3,7
+a712718e6596ba946f29a99838d82f95b9ebb1ce,default,4,"When the sentence representation is enhanced with topic information, it leads to significant improvements on small-scale unbalanced datasets. According to the document, the model's performance is notably enhanced. Specifically, the accuracy increases by 7.36% and the F1 score increases by 9.69% compared to a base",0,0.2979,8
+d46c0ea1ba68c649cc64d2ebb6af20202a74a3c7,default,4,"Clipping negative PMI (also known as Positive PMI or PPMI) at zero has several disadvantages:
+
+1. **Loss of Scale Information**: Clipping negative PMI values to zero discards the scale information present in the original negative PMI values. This means that the magnitude of the negative co-occ",0,0.0377,7
+e35c2fa99d5c84d8cb5d83fca2b434dcd83f3851,default,4,"The dataset was built using two lists of annotated Twitter accounts based on previous works. Specifically:
+
+1. For the non-factual accounts, the dataset includes 180 Twitter accounts from BIBREF1. These accounts were selected based on public resources where suspicious Twitter accounts were annotated with the main fake news types: click",1,0.3636,7
+8b0abc1907c2bf3e0256f8cf85e0ba66a839bd92,default,4,"Based on the provided documents, there is no explicit mention of deep learning models being used in any of the pipeline components for processing Portuguese texts. The descriptions focus on traditional natural language processing (NLP) techniques such as part-of-speech tagging, named entity recognition, dependency parsing, semantic role labeling, and subject-verb",1,0.0417,7
+1b1a30e9e68a9ae76af467e60cefb180d135e285,default,4,"Based on the information provided in Document [4], the dataset comprises a total of 353 conversations from 40 speakers. However, the exact size of the created dataset, specifically the number of samples, is not explicitly stated in the documents provided. The documents mention that the dataset is used to train a model",0,0.1852,7
+2dbf6fe095cd879a9bf40f110b7b72c8bdde9475,default,4,"A hierarchical embedding structure is proposed to address the issue of group-specific vectors being difficult to infer, especially for smaller groups. This approach ties the individual embedding vectors together by sharing statistical strength among them. Specifically, the hierarchical model imposes a hierarchical structure that allows sharing statistical strength among the per-group variables. Each group \( \text",0,0.1053,7
+1522ccedbb1f668958f24cca070f640274bc2549,default,4,"The task proposes an evaluation through extrinsic evaluation. Specifically, for each of the 58 peer summaries in TAC2008, the importance estimates of the propositions contained in the summaries are calculated and averaged across the three topics. These calculated scores are then compared to the manual responsiveness scores assigned during TAC.",0,0.0357,7
+127d5ddfabec5c58832e5865cbd8ed0978c25a13,default,4,"The document does not explicitly mention a word-level baseline. However, it discusses a character-level model called ""tweet2vec"" and compares its performance against a word-level model. The word-level model is mentioned in the context of setting the vocabulary size \( V \) to 8K, 15K, and",0,0.1538,7
+f5e6f43454332e0521a778db0b769481e23e7682,default,4,"The pivot-based baselines mentioned in the documents include:
+
+1. **Pivoting**: This involves translating the source language to a rich-resource pivot language first, and then translating the pivot language to the target language. This method is highlighted as having issues such as doubled decoding time and the propagation of translation errors.
+
+2.",1,0.2759,7
+0ab3df10f0b7203e859e9b62ffa7d6d79ffbbe50,default,4,"Based on the information provided in the documents, there isn't a specific evaluation metric mentioned directly. However, the results are summarized in terms of classification accuracy. The document mentions:
+
+""The average classification accuracy results are summarised in Table TABREF9. The accuracies reported are for classifying a piece of text by its specific",1,0.1277,7
+7ab9c0b4ceca1c142ff068f85015a249b14282d0,default,4,"Yes, they incorporate WordNet into the model. Specifically, they extract word sense glosses from WordNet 3.0 to create context-gloss pairs. These context-gloss pairs are then used to train the model, treating the WSD task as a sentence-pair classification problem.",0,0.4364,7
+f94b53db307685d572aefad52cd55f53d23769c2,default,4,"Based on the information provided in the documents, the concept of variance reduction is discussed in relation to the Expected Gradient Length (EGL) method. However, the exact mathematical derivation or formula for calculating variance from model outputs is not explicitly detailed in the provided documents.
+
+The documents suggest that EGL is motivated by the idea of measuring",0,0.2535,7
+cb6a8c642575d3577d1840ca2f4cd2cc2c3397c5,default,4,"Based on the information provided in Document [3], the authors initialized the embeddings of the words with 300-dimensional Glove embeddings. Therefore, they did use pretrained embeddings.",0,0.0,7
+06cc8fcafc0880cf69a2514bb7341642b9833041,default,4,"Based on the information provided in the documents, there isn't a specific mention of the exact size of the real-world civil case dataset used for the experiments. The documents discuss the construction of a real-world dataset for experiments but do not specify the number of cases included in this dataset. Therefore, I cannot determine the size of",0,0.0417,8
+cb77d6a74065cb05318faf57e7ceca05e126a80d,default,4,"Based on the information provided, there isn't a specific baseline mentioned directly. However, we can infer some key aspects of a baseline from the text:
+
+1. **Initial Performance**: The text indicates that without using a dropout layer, the F1 score is at its lowest. This suggests that the dropout layer serves as a",0,0.0,7
+4ac2c3c259024d7cd8e449600b499f93332dab60,default,4,"Based on the provided documents, there is no explicit mention of results being reported only on English data. The documents discuss approaches for event detection on microposts across different domains, including cyber security and death of politicians, using datasets collected from Twitter. However, the specific details about the language of the data are not provided",0,0.0,8
+e8f969ffd637b82d04d3be28c51f0f3ca6b3883e,default,4,"The evaluation methods used in the study include ROGUE, which is a metric for comparing summaries. Specifically, the ROGUE scores reported include:
+
+- ROGUE-1: Measures the recall and precision for unigram overlap between the reference and the predicted summary.
+- ROGUE-2: Measures the recall",0,0.44,7
+79413ff5d98957c31866f22179283902650b5bb6,default,4,"The dataset used for evaluating the tag recommendation approaches includes:
+
+1. Editor tags provided by the editors.
+2. Amazon search terms derived from search query logs of e-books for 12 months (November 2017 to October 2018).
+3. Metadata fields of e-books such as ISBN,",0,0.3636,7
+6a219d7c58451842aa5d6819a7cdf51c55e9fc0f,default,4,"The document does not specify any particular domains covered in the CoVoST corpus. It mentions that the corpus is ""diversified with over 11,000 speakers and over 60 accents"" but does not detail the specific domains they cover. Therefore, no specific domains can be inferred from the information",0,0.2449,7
+f85f2a532e7e700d9f8f9c09cd08d4e47b87bdd3,default,4,"The goal of investigating NLP gender bias specifically in the news broadcast domain and Anchor role is to understand how gender disparities in these roles impact the performance of automatic speech recognition (ASR) systems. By analyzing the gender representation in French broadcast corpora, particularly focusing on Anchor speakers, the study aims to identify whether gender bias",0,0.1867,7
+2c59528b6bc5b5dc28a7b69b33594b274908cca6,default,4,"A semicharacter architecture is a type of neural network model designed to handle sentences with misspelled characters. Specifically, it processes a sentence of words where some characters might be incorrect. The model predicts the correct words at each step by representing each input word as a concatenation of:
+
+1. A one-hot vector",0,0.4138,8
+de3b1145cb4111ea2d4e113f816b537d052d9814,default,4,"The baseline approach used in the experiment is a model that uses almost the same tweet data as the one used for training, as described in the document. Specifically, this baseline uses over 5 million tweets, including one of 131 emotional hashtags based on Parrott's three-level categorization of emotions in seven categories",0,0.1515,7
+56b034c303983b2e276ed6518d6b080f7b8abe6a,default,4,"The datasets used in the experiments are:
+
+1. **FSD dataset**: A social media dataset containing 2,453 tweets annotated with 20 events.
+2. **Twitter dataset**: A social media dataset collected from tweets published in December 2010, containing 1,000 tweets",1,0.25,7
+23e16c1173b7def2c5cb56053b57047c9971e3bb,default,4,The state-of-the-art deep neural network model used in this paper is an LSTM (Long Short-Term Memory) model.,0,0.2353,8
+e48e750743aef36529fbea4328b8253dbe928b4d,default,4,"Based on the provided documents, the dataset used for the EmoInt-2017 task, which is the focus of the paper, is not explicitly named. However, it is mentioned that the system was evaluated on a dev data set and that the train and dev sets were merged to perform 10-fold",0,0.0851,8
+d98847340e46ffe381992f1a594e75d3fb8d385e,default,4,"For recognizing question entailment (RQE), the study uses both machine learning and deep learning methods. Specifically, it compares:
+
+1. **Machine Learning Methods**: 
+   - Logistic Regression, which achieved the best accuracy of 98.61% on the full Clinical-QE dataset of 8,58",1,0.1081,7
+8f16dc7d7be0d284069841e456ebb2c69575b32b,default,4,"In the experiments, various versions of LiLi are used as baselines. These include:
+
+1. **Single**: A version where a single prediction model is trained for all test relations.
+2. **Sep**: This version does not transfer past learned weights for initializing the prediction model, meaning it disables the lifelong learning mechanism.",1,0.2807,7
+7d2f812cb345bb3ab91eb8cbbdeefd4b58f65569,default,4,"According to Document [3], two pairs of ERPs previously identified in the literature as being related to each other benefit from joint training. These pairs are not specified in the provided documents, but based on the context, it implies that there are specific ERP pairs that show relationships when jointly trained. Further details would need to be",0,0.087,7
+f2155dc4aeab86bf31a838c8ff388c85440fce6e,default,4,"Based on the provided information, the method incorporating shallow syntactic features via chunk label embeddings does not seem to offer significant benefits in the sentiment classification task. Specifically, the results indicate that chunk features are slightly harmful on average, with high variance. Additionally, the performance of the method (mSynC) is similar to that",0,0.0,7
+9da1e124d28b488b0d94998d32aa2fa8a5ebec51,default,4,"Previous state-of-the-art results refer to the best-performing methods available before the research presented in the document. According to the document, the best model performance achieved with a dropout rate of 0.1 and a learning rate of 0.05 resulted in an absolute improvement of 2% for the overall F",0,0.1154,8
+81588e0e207303c2867c896f3911a54a1ef7c874,default,4,"The datasets used in the experiments consist of dialogues from two sources:
+
+1. **Friends**: Dialogues come from the scripts of all ten seasons of the TV sitcom ""Friends"". These dialogues are annotated with emotions and are structured as sequences of utterances.
+   
+2. **EmotionPush**: Dialogues are made",0,0.1333,7
+5daeb8d4d6f3b8543ec6309a7a35523e160437eb,default,4,"Based on the information provided, the tweets are in English. This is indicated by the mention of ""OLID"" in the context of the Shared Task SemEval 2019 Task 6: Identifying and Categorizing Offensive Language in Social Media (OffensEval), which refers to a dataset of English",1,0.05,7
+1ed49a8c07ef0ac15cfa6b7decbde6604decbd5b,default,4,"The approach described achieves state-of-the-art results on the Multi30K dataset. This dataset is built and tested on the Multi30K dataset, which contains 29,000 instances for training, 1,014 for development, and 1,000 for testing. The",0,0.0625,7
+2c78993524ca62bf1f525b60f2220a374d0e3535,default,4,The specific sources of the datasets are not mentioned in the provided search results. The focus appears to be on the methodologies and improvements made in the clustering algorithms rather than the origins of the datasets themselves.,0,0.0,8
+f428618ca9c017e0c9c2a23515dab30a7660f65f,default,4,"The document compares several machine learning based approaches for Bengali question classification. Specifically, the following classifiers were compared:
+
+1. Multi-Layer Perceptron (MLP)
+2. Naive Bayes Classifier (NBC)
+3. Support Vector Machine (SVM)
+4. Gradient Boosting Classifier (GBC)
+5",1,0.4762,7
+d201b9992809142fe59ae74508bc576f8ca538ff,default,4,"Based on the information provided, the graph representation itself is not explicitly described as being supervised. The documents mention various graph neural networks like GCNs, MPNNs, and GATs, but do not specify if their training involves supervision. Instead, the focus seems to be on unsupervised pre-training methods, particularly",0,0.1333,7
+26327ccebc620a73ba37a95aabe968864e3392b2,default,4,"They look at several aspects of conversation flow in their study, including:
+
+1. **Talking Points**: Words that form the basis of a side's stance on the motion. These are identified by words whose frequency of usage differs significantly between the two teams during the introduction.
+
+2. **Discussion Points**: Ideas that are adopted and",0,0.1695,7
+bc84c5a58c57038910f7720d7a784560054d3e1a,default,4,"The corpus, CoVoST, includes speech data from 11 languages translated into English. These languages are French (Fr), German (De), Dutch (Nl), Russian (Ru), Spanish (Es), Italian (It), Turkish (Tr), Persian (Fa), Swedish (Sv), Mongolian (M",0,0.6667,7
+b0d66760829f111b8fad0bd81ca331ddd943ef41,default,4,"Future work plans include improving the sensationalism scorer and investigating the applications of dynamic balancing methods between Reinforcement Learning (RL) and Maximum Likelihood Estimation (MLE) in text generation. Specifically, the authors suggest:
+
+1. Improving the sensationalism scorer to better predict the sensational nature of headlines.
+2. Exploring",1,0.4545,7
+bd5bd1765362c2d972a762ca12675108754aa437,default,4,"Based on the information provided, the paragraph-level neural network model achieves a macro-average F1-score of 48.82% in predicting implicit discourse relations. This score outperforms previous neural tensor network models (like BIBREF18) by more than 2 percentage points and surpasses the best previous",0,0.7273,8
+b3d01ac226ee979e188a4141877a6d2a5482de98,default,4,"Non-expert annotators, when engaged in a gamified adversarial setting with appropriate incentives, have demonstrated remarkable creativity in finding and exploiting weaknesses in current state-of-the-art NLI models. They have successfully identified and exploited vulnerabilities that even experienced annotators might miss, contributing to the difficulty of the benchmark. This highlights that",0,0.1622,7
+2eb9280d72cde9de3aabbed993009a98a5fe0990,default,4,"Based on the information provided, the final dataset consists of 13,939 questions. Specifically, the document mentions:
+
+- The dataset includes 13,939 questions.
+- The dataset is split into training (9,731 questions), development (1,411 questions), and",1,0.069,7
+8c852fc29bda014d28c3ee5b5a7e449ab9152d35,default,4,"In the experiment, the following models are used:
+
+1. **CNN System**: Achieved a higher performance with a macro-F1 score of 0.69.
+2. **BiLSTM Model**: Adapted from the sentiment analysis system and modified to predict offensive labels. It consists of an input embedding layer,",0,0.0851,7
+22ccee453e37536ddb0c1c1d17b0dbac04c6c607,default,4,"Based on the information provided in the documents, the training data from English datasets was translated into Spanish. No other languages are mentioned as being translated into Spanish for this study.",1,0.069,7
+74e866137b3452ec50fb6feaf5753c8637459e62,default,4,"The manual Pyramid scores used in the study are derived from semi-manual human judgments. Specifically, the pyramid scores are calculated based on the organization of content units in the gold human-written summaries into tiers, where higher tiers indicate higher importance. These scores are used to compare against the evaluation metrics like Rouge and Sera to determine",0,0.1481,7
+fd753ab5177d7bd27db0e0afc12411876ee607df,default,4,"The baseline for the FLC task generates spans and selects one of the 18 techniques randomly. For the SLC task, the baseline system is a very simple logistic regression classifier with default parameters, where the input instances are represented with a single feature: the length of the sentence.",1,0.8308,7
+88bf368491f9613767f696f84b4bb1f5a7d7cb48,default,4,"Based on the information provided, both human and machine translation can introduce artifacts that affect cross-lingual transfer learning. Specifically:
+
+1. **Human Translation**: The paper mentions that translating the premise and hypothesis independently can reduce lexical overlap between them, which current models are highly sensitive to. This suggests that human translation introduces artifacts that",0,0.0,7
+aa6d956c2860f58fc9baea74c353c9d985b05605,default,4,"For the summarization task, the ROUGE unigram score was used as the evaluation metric. This score compares the auto-generated summaries with the manually generated summaries for a dataset of 100 employees.",1,0.2069,7
+54830abe73fef4e629a36866ceeeca10214bd2c8,default,4,"The evaluation of ISWC and WWW conference publications involved utilizing the Latent Dirichlet Allocation (LDA) topic model along with the Gibbs sampling method. Specifically, the study applied LDA to perform topic extraction and then used Gibbs sampling as an evaluation parameter. By doing so, they were able to discover the relationship between",0,0.35,7
+f0b1d8c0a44dbe8d444a5dbe2d9c3d51e048a6f6,default,4,"Based on the information provided, the proposed model ALOHA, when combined with Human Level Attributes (HLAs) and a dialogue dataset, achieves performance that is significantly better than baselines. Specifically, the document mentions that ALOHA ""achieves"" certain performance metrics, but does not provide direct comparisons to baselines",0,0.058,7
+43eecc576348411b0634611c81589f618cd4fddf,default,4,"The GAN models used as baselines to compare against ARAML included:
+
+- MLE (Maximum Likelihood Estimation): A RNN model trained with MLE objective.
+- SeqGAN: The first text GAN model that updates the generator with policy gradient based on the rewards from the discriminator.
+- LeakGAN:",1,0.1333,8
+3cd185b7adc835e1c4449eff81222f5fc15c8500,default,4,"Based on the provided documents, the authors propose a method to detect ""smart"" spammers on social networks using a topic model approach, specifically Latent Dirichlet Allocation (LDA). Here’s how they detect spammers:
+
+1. **Data Collection**: They collect a dataset of spammers, including both content poll",0,0.0769,8
+e2e977d7222654ee8d983fd8ba63b930e9a5a691,default,4,"Based on the information provided, they use connectionist bi-directional recurrent neural networks (connectionist bi-directional RNNs) for sentence classification tasks. Specifically, the document mentions ""Furthermore, we propose connectionist bi-directional recurrent neural networks and introduce ranking loss for their optimization.""",0,0.0,8
+fde700d5134a9ae8f7579bea1f1b75f34d7c1c4c,default,4,"The speech was collected through a crowdsourcing approach using an Android application. Respondents installed the application on their personal devices and recorded several phrases in different sessions. The Android application conducted various checks on each utterance; if it passed all checks, the respondent was directed to the next phrase. This process ensured that only high-quality",1,0.25,7
+c88a846197b72d25e04ec55f00ee3e72f655504c,default,4,"They use the UN General Debate Corpus BIBREF11, which contains every country statement in the UN General Debate between 1970 and 2014.",0,0.2667,7
+4907096cf16d506937e592c50ae63b642da49052,default,4,"The authors provide examples to illustrate the challenges posed by the context-dependent nature of online aggression. Specifically, they give two examples:
+
+1. **Example 1**: 
+   - **Context Tweet (1)**: ""I hate when I'm sitting in front of the bus and somebody with a wheelchair gets on.""
+   -",0,0.0833,7
+c8541ff10c4e0c8e9eb37d9d7ea408d1914019a9,default,4,"For South African languages LID, several datasets are employed:
+
+1. **DSL 2015 & DSL 2017 Shared Tasks Datasets**: These datasets consist of text sentences labelled by language. They are often used in LID benchmarks and are available on Kaggle.
+   
+2. **JW",1,0.2,7
+c17b609b0b090d7e8f99de1445be04f8f66367d4,default,4,"Based on the information provided in the documents, the Rouge scores are not explicitly mentioned. The documents discuss various aspects of the summarization models, including experimental setups, implementation details, and results, but specific Rouge scores for the models are not detailed. To provide accurate Rouge scores, we would need additional data or results tables that",0,0.1205,7
+307e8ab37b67202fe22aedd9a98d9d06aaa169c5,default,4,"Based on the information provided, the paper does not explicitly report the performance of a baseline model on South African languages LID. The document mentions that the proposed algorithm is evaluated against recent approaches using existing test sets from previous works on South African languages, including the Discriminating between Similar Languages (DSL) 2015",0,0.0,7
+c571deefe93f0a41b60f9886db119947648e967c,default,4,"The datasets used in the study include:
+
+1. **MIMIC Database**: Specifically, the MIMIC database contains 55,177 discharge summary reports and 4,475 discharge addendums for 41,127 distinct patients. Only the original discharge reports were included in",0,0.0,8
+9a8b9ea3176d30da2453cac6e9347737c729a538,default,4,"Based on the experiments described, the hybrid NER model achieved the following performance results:
+
+- On synthesized queries: 
+  - F1 score of 0.995
+
+- On clinical notes:
+  - F1 score of 0.948
+
+On the other hand, the i2b2",0,0.6774,7
+d3093062aebff475b4deab90815004051e802aa6,default,4,"The baselines mentioned in the documents include:
+
+1. Majority: This method predicts the most frequent class in the dataset.
+2. SVM models: Support Vector Machines with various features such as n-gram or average word embeddings.
+3. Deep learning models: Including RCNN (Recurrent Convolutional Neural Network) where",0,0.3014,7
+b9d07757e2d2c4be41823dd1ea3b9c7f115b5f72,default,4,"The ancient Chinese dataset comes from bilingual ancient-modern Chinese articles collected from the internet. More specifically, a large part of the ancient Chinese data used in the dataset comes from ancient Chinese history records in several dynasties (approximately 1000BC-200BC) and articles written by celebrities of that",0,0.5517,8
+9ecde59ffab3c57ec54591c3c7826a9188b2b270,default,4,"Based on the information provided in the documents, the modern MRC gold standards analyzed in this work include:
+
+1. **Modern MRC benchmarks** selected to represent all four commonly used problem definitions.
+2. These benchmarks were chosen to be relevant and were published between 2016 and 2019.",0,0.25,7
+18942ab8c365955da3fd8fc901dfb1a3b65c1be1,default,4,"The hotel reviews in the dataset are from TripAdvisor. This is indicated in Document [3], which states, ""We used a set of reviews extracted from the TripAdvisor website and originally proposed in BIBREF10 and BIBREF11.""",1,0.0625,7
+b1bc9ae9d40e7065343c12f860a461c7c730a612,default,4,"The document discusses the development of a variety of ShapeWorldICE datasets, which are used in this work. These datasets are categorized into three types of captioning tasks based on distinct aspects of reasoning abilities:
+
+1. **Existential Descriptions**: Examine whether a certain object is present in an image.
+2. **Spatial",0,0.1379,7
+bd419f4094186a5ce74ba6ac1622b24e29e553f4,default,4,"The baseline models performed poorly on the RUN dataset. Specifically, the best baseline model, NO-MOVE, reached an accuracy of 30.3% on single sentences and 0.3% on complete paragraphs. This indicates that the baseline models struggled to accurately follow the navigation instructions.",1,0.4783,7
+5f2bade0881c719ab026bc2e2962e2ada96cdb25,default,3,"Yes, the document mentions experiments conducted with GluonCV/NLP. Specifically, it states:
+
+""In the experiments, we compare model performance between GluonCV/NLP and other open source implementations with Caffe, Caffe2, Theano, and TensorFlow, including ResNet for image classification (ImageNet),",1,0.0556,6
+9a05a5f4351db75da371f7ac12eb0b03607c4b87,default,4,"The experiments were conducted on two public datasets: Europarl and MultiUN. Specifically:
+
+- Europarl was used to compare the zero-shot results of various approaches.
+- MultiUN was used to evaluate the zero-shot performance of the best approach, MLM+BRLM-SA, and to compare its performance with strong baselines like",1,0.093,7
+dac087e1328e65ca08f66d8b5307d6624bf3943f,default,4,"No, this paper does not introduce an unsupervised approach to spam detection. Instead, it utilizes the Latent Dirichlet Allocation (LDA) model, which is a supervised topic modeling technique. The LDA model is applied to classify users into different categories based on their tweet content, aiming to distinguish between sp",1,0.0435,8
+b9d168da5321a7d7b812c52bb102a05210fe45bd,default,4,"Based on the information provided in the documents, there is no specific mention of whether the model uses attention mechanisms. The system described employs an encoder-decoder architecture over character sequences, but details about attention mechanisms or other advanced features are not provided. Therefore, we cannot definitively state whether the model includes attention or not.",0,0.0,7
+9a9d225f9ac35ed35ea02f554f6056af3b42471d,default,4,"Textual patterns are extracted from an annotated corpus. Specifically, the method described involves aligning the original and corrected sentences in the corpus and identifying short transformation patterns in the form of (incorrect phrase, correct phrase). These patterns capture known incorrect sequences and are used to insert errors into grammatically correct sentences. The length of each",0,0.1071,8
+d64383e39357bd4177b49c02eb48e12ba7ffd4fb,default,4,KAR is an end-to-end MRC (Machine Reading Comprehension) model.,0,0.0,8
+5a81732d52f64e81f1f83e8fd3514251227efbc7,default,4,"The dataset used for this study is an annotated Twitter dataset constructed based on a hierarchical model of depression-related symptoms, as mentioned in Document [3]. This dataset contains 9,473 annotations for 9,300 tweets, where each tweet is annotated as either ""no evidence of depression"" or ""e",0,0.3729,7
+78536da059b884d6ad04680baeb894895458055c,edge_order,1,"Based on the information provided, there are no explicit baseline results mentioned for speculation detection and scope resolution. However, the paper does provide comparative results against previous work:
+
+- On the speculation detection task, they achieved a gain of 0.42 F1 points on BF (BioScope Full Papers) and 1.",0,0.0303,7
+4944cd597b836b62616a4e37c045ce48de8c82ca,edge_order,1,"The document does not explicitly list all the transfer learning tasks that are evaluated. However, based on the context, it mentions that the evaluation is done across several SentEval transfer tasks. The seven tasks mentioned are:
+
+1. MR: Sentiment prediction for movie reviews snippets on a five start scale.
+2. CR: Sent",1,0.2124,7
+5913930ce597513299e4b630df5e5153f3618038,edge_order,2,"Their model improves interpretability compared to softmax transformers by allowing attention heads to dynamically adapt their sparsity patterns. Specifically, the adaptively sparse Transformer uses $\alpha$-entmax instead of the standard softmax normalization, which enables the model to assign precise zero weights to low-scoring words. This flexibility in sparsity patterns means",0,0.2,7
+cd32a38e0f33b137ab590e1677e8fb073724df7f,edge_order,2,"Based on the information provided, the paper explores the creation and use of artificial errors in English. No mention is made of exploring other languages.",1,0.087,7
+660284b0a21fe3801e64dc9e0e51da5400223fe3,edge_order,2,"This approach, known as GM$\_$KL (Gaussian Mixture using KL Divergence), compares favorably to other word sense disambiguation (WSD) approaches that employ word embeddings. Specifically, the document highlights several key points comparing GM$\_$KL to other methods:
+
+1. **Word Similarity",0,0.08,7
+fff5c24dca92bc7d5435a2600e6764f039551787,edge_order,1,"The StackExchange dataset was collected by building a new benchmark based on the public StackExchange data, specifically using questions with titles as source and user-assigned tags as target keyphrases. However, the dataset presents some challenges compared to scientific publications, such as fewer keyphrases per data point and the presence of general terminology",0,0.1667,8
+b1cf5739467ba90059add58d11b73d075a11ec86,edge_order,7,"No, the document does not explicitly state that the results are only reported for English. The CoNLL-2003 dataset mentioned is indeed an English dataset, but the document does not indicate that results are only reported for English. It mentions evaluating on the English NER dataset from CoNLL-20",0,0.0,8
+ee417fea65f9b1029455797671da0840c8c1abbe,edge_order,4,"Based on the information provided, they do not seem to be using off-the-shelf NLP systems to build their assistant. Instead, they have developed their own custom NLU and dialogue management components. Specifically, they implemented an NLU unit utilizing handcrafted rules, Regular Expressions (RegEx), and Elasticsearch (ES",0,0.0,7
+52f9cd05d8312ae3c7a43689804bac63f7cac34b,edge_order,7,"Based on the information provided in the documents, the authors do not explicitly state that humans' robustness to noise is due to their general knowledge. Instead, they suggest that integrating general knowledge into MRC models can make them more robust to noise. The robustness to noise of KAR is highlighted as a significant advantage compared",0,0.0,8
+bc730e4d964b6a66656078e2da130310142ab641,edge_order,1,"Based on the provided documents, the classifiers used in the approach described are not explicitly named. However, the document mentions the exploration of different architectures for the target model during the model training phase. Specifically, it states:
+
+""We explore MLP with 1, 2 and 3 hidden layers and apply a grid search in",0,0.0426,7
+b8d0e4e0e820753ffc107c1847fe1dfd48883989,edge_order,4,"Based on the information provided, the approach described uses adjacent mentions to construct feature vectors and subgraphs. Specifically, the text mentions:
+
+""Let darker blue indicate higher probability of being predicted, the correct candidate INLINEFORM3 becomes bluer due to its bluer neighbor nodes of other mentions INLINEFORM4.""
+
+This indicates that the",0,0.1111,7
+dfca00be3284cc555a6a4eac4831471fb1f5875b,edge_order,2,"The testing dataset is derived from combining MIMIC-III and PubMed data sources. Specifically, it includes all the notes data from MIMIC-III (NOTEEVENTS table) and Case Reports articles from PubMed. Each term-sense pair in the testing dataset has at least 11 and up to",0,0.1569,8
+7b4fb6da74e6bd1baea556788a02969134cf0800,edge_order,7,"Based on the information provided, there isn't explicit mention of whether the model is trained from a checkpoint or if it starts from scratch. The document focuses on proposing and evaluating a new method for enhancing the pre-training objectives, specifically adding the Previous Sentence Prediction (PSP) task alongside Next Sentence Prediction (NSP). It",0,0.0,8
+41b70699514703820435b00efbc3aac4dd67560a,edge_order,5,"The dataset is about divorce proceedings, which is described as a typical yet complex field of civil cases.",1,0.1176,8
+7f207549c75f5c4388efc15ed28822672b845663,edge_order,2,"Based on the information provided in the documents, training SBERT involves fine-tuning it on a specific dataset. The training details indicate that SBERT is trained on the combination of the SNLI (Stanford Natural Language Inference) and Multi-Genre NLI datasets. 
+
+The training process involves:
+- One epoch of",0,0.0,7
+b6f15fb6279b82e34a5bf4828b7b5ddabfdf1d54,edge_order,4,"Based on the information provided, the authors compare their approaches with the following multilingual approaches:
+
+1. **Pivoting**: A strong baseline in the zero-shot scenario that multilingual NMT systems often fail to beat.
+2. **Multilingual Neural Machine Translation (MNMT)**: Systems that use parallel data to translate",0,0.1364,7
+d9412dda3279729e95fcb35cbed09e61577a896e,edge_order,6,"Based on the provided search results, specific evaluation metrics are not explicitly reported. However, the document mentions that the model's performance is evaluated on the divorce proceedings dataset. The evaluation includes comparing the model's results against various baselines and other state-of-the-art models under classification and question answering frameworks. The document also states that",0,0.0392,8
+ceb767e33fde4b927e730f893db5ece947ffb0d8,edge_order,7,"They labeled topics in the history of present illness (HPI) notes, including demographics, diagnosis history, and symptoms/signs, among others.",0,0.3636,7
+6ecb69360449bb9915ac73c0a816c8ac479cbbfc,edge_order,7,"Based on the information provided, Macaw supports the following modalities:
+
+1. Text
+2. Speech
+3. Image
+4. Click (likely referring to selecting options or links)
+
+These modalities enable multi-modal interactions, allowing users to engage with Macaw through various forms of input and output.",0,0.1739,7
+0a5ffe4697913a57fda1fd5a188cd5ed59bdc5c7,edge_order,1,"The languages explored in the study include:
+
+1. Bulgarian
+2. Croatian
+3. Czech
+4. Danish
+5. English
+6. French
+7. German
+8. Indonesian
+9. Italian
+10. Norwegian
+11. Persian
+12. Polish
+13. Portuguese",1,0.5532,7
+ee2c9bc24d70daa0c87e38e0558e09ab97feb4f2,edge_order,4,"Based on the information provided in the documents, there is no explicit mention of active learning being used to create the dataset. Instead, the process involves crowdsourcing workers to annotate data, with the creation of the dataset through multiple rounds of annotation and refinement. Each round involves collecting data from different sources and annotators, and then",1,0.0392,7
+0602a974a879e6eae223cdf048410b5a0111665e,edge_order,5,"This approach, AEM (Adversarial-neural Event Model), outperforms the following baseline approaches:
+
+1. K-means - A well-known data clustering algorithm implemented using the sklearn toolbox.
+2. LEM (Bayesian Modeling Approach for Open-Domain Event Extraction) - Treats an event as a latent",1,0.1111,8
+b14217978ad9c3c9b6b1ce393b1b5c6e7f49ecab,edge_order,5,"They test their conflict method on Task 1: Quora Duplicate Question Pair Detection. Specifically, they use a dataset of question pairs labeled as 1 or 0 depending on whether a pair is duplicate or not, respectively. They then train a binary classifier to detect high-click and low-click questions.",1,0.2857,8
+867290103f762e1ddfa6f2ea30dd0a327f595182,edge_order,3,"Based on the information provided in the documents, there are no specific Chinese datasets mentioned. The focus appears to be on English datasets and the performance of the models on these languages. There is mention of ""English and Chinese,"" but no details about Chinese-specific datasets being used.",0,0.1053,7
+5cc2daca2a84ddccba9cdd9449e51bb3f64b3dde,edge_order,2,"Based on the information provided in the documents, no specific models were mentioned for the baseline results of the three NLP tasks: speech recognition, speech synthesis, and machine translation. The documents describe the methodology and processes used to create the baselines, but do not specify the exact models employed. 
+
+For example, regarding speech",0,0.25,7
+9176d2ba1c638cdec334971c4c7f1bb959495a8e,edge_order,5,"The document does not explicitly define specific source and target domains. However, based on the context, it seems that the source domain has labeled data, while the target domain has unlabeled data. The document mentions:
+
+- The dataset contains 4 different domains: Book (B), DVDs (D), Electronics (E), and",0,0.2821,7
+a712718e6596ba946f29a99838d82f95b9ebb1ce,edge_order,8,"When sentence representation is enhanced with topic information, it significantly improves the performance on small-scale unbalanced datasets. According to the document, enhancing the sentence representation with topic information improves the performance by a large margin. Specifically, the document mentions that the model achieves a notable increase in accuracy and F1 score when topic information is incorporated",0,0.2029,8
+d46c0ea1ba68c649cc64d2ebb6af20202a74a3c7,edge_order,4,"Clipping negative PMI (also known as Positive PMI or PPMI) at zero has several disadvantages:
+
+1. **Loss of Scale Information**: Clipping negative PMI values at zero discards the scale information present in the original PMI values. This means that the magnitude of the PMI values, which",0,0.0,7
+e35c2fa99d5c84d8cb5d83fca2b434dcd83f3851,edge_order,7,"The dataset was built based on two lists of annotated Twitter accounts. Specifically, for the non-factual accounts, the researchers relied on a list of 180 Twitter accounts from BIBREF1, which were annotated based on public resources where suspicious Twitter accounts were categorized into fake news types such as clickbait,",0,0.3793,7
+8b0abc1907c2bf3e0256f8cf85e0ba66a839bd92,edge_order,4,"Based on the provided documents, there is no explicit mention of deep learning models being used for any of the pipeline components. The descriptions focus on traditional machine learning techniques and libraries such as Hidden Markov Models (HMMs), as well as rule-based approaches like Freeling for part-of-speech tagging and named entity recognition",1,0.04,7
+1b1a30e9e68a9ae76af467e60cefb180d135e285,edge_order,7,"Based on the information provided in Document [3], the dataset created for this project comprises a total of 353 conversations from 40 speakers (11 nurses, 16 patients, and 13 caregivers). However, the exact size of the created dataset is not explicitly stated in the given documents.",1,0.4615,7
+2dbf6fe095cd879a9bf40f110b7b72c8bdde9475,edge_order,4,"The hierarchical embedding structure is proposed as a method to tie the individual embedding vectors together, sharing statistical strength among them. Specifically, the hierarchical approach imposes a hierarchical structure that allows sharing statistical strength among the per-group variables. This is achieved by assuming that each group-specific embedding representation is tied through a global embedding. 
+
+In more",0,0.2105,7
+1522ccedbb1f668958f24cca070f640274bc2549,edge_order,6,"The task proposes a combination of intrinsic and extrinsic evaluations. 
+
+Intrinsic evaluation involves assessing the reliability and consistency of the crowdsourced importance annotations through various methods:
+
+- Calculating average agreement and majority agreement for Likert-scores and pairwise comparisons.
+- Repeating the data collection for three randomly selected topics and calculating correlations between",0,0.0339,7
+127d5ddfabec5c58832e5865cbd8ed0978c25a13,edge_order,5,"The document does not explicitly mention a word-level baseline. However, it compares the performance of the tweet2vec model against a word-level model. The tweet2vec model is described as a character-level encoder for social media posts, while the word-level model uses independent vectors assigned to each word type. The tweet2vec",0,0.2143,7
+f5e6f43454332e0521a778db0b769481e23e7682,edge_order,1,"The pivot-based baselines mentioned in the provided documents include:
+
+1. **Pivoting**: This involves translating the source language to the pivot language and then translating the pivot language to the target language. This method is considered a strong baseline in the zero-shot scenario where multilingual NMT systems often struggle to perform well.",1,0.2807,7
+0ab3df10f0b7203e859e9b62ffa7d6d79ffbbe50,edge_order,1,"Based on the information provided in the documents, there isn't a specific mention of a particular evaluation metric used for the classification accuracy. However, the results are summarized in Table TABREF9, which indicates that the average classification accuracy is reported. This suggests that accuracy is the primary evaluation metric used for the classification tasks.
+
+The",1,0.125,7
+7ab9c0b4ceca1c142ff068f85015a249b14282d0,edge_order,4,"Yes, they incorporate WordNet into the model. Specifically, they extract word sense glosses from WordNet 3.0 to create context-gloss pairs. These pairs are used to train the model, treating the WSD task as a sentence-pair classification problem. This approach allows the model to leverage gloss information from",0,0.3871,7
+f94b53db307685d572aefad52cd55f53d23769c2,edge_order,1,"Based on the information provided, the variance in the context of Expected Gradient Length (EGL) is calculated by considering the expectation of the gradient norm over all possible labelings. Specifically, since the labels are unknown for the instances being evaluated, EGL computes the expectation of the gradient norm across all possible labelings of the instances",0,0.1791,7
+cb6a8c642575d3577d1840ca2f4cd2cc2c3397c5,edge_order,1,"Based on the information provided, they initialized the embeddings of the words with 300-dimensional Glove embeddings. Therefore, they do use pretrained embeddings.",0,0.0,7
+06cc8fcafc0880cf69a2514bb7341642b9833041,edge_order,5,"Based on the information provided in the documents, the real-world civil case dataset used for experiments is constructed and the authors plan to publish it for further research. However, the exact size of this dataset is not specified in the given search results. The dataset appears to be designed to be representative of civil cases, considering factors like",0,0.0377,8
+cb77d6a74065cb05318faf57e7ceca05e126a80d,edge_order,4,"Based on the information provided, there isn't a specific baseline mentioned directly. However, the document discusses how the researchers determined the optimal dropout rate. They found that when no dropout layer was used, the F1 score was at its lowest. As they increased the dropout rate, the F1 score initially improved but started to",0,0.0,7
+4ac2c3c259024d7cd8e449600b499f93332dab60,edge_order,6,"Based on the provided documents, there is no explicit mention of whether the results are reported only on English data. The documents discuss event detection on Twitter microposts, which typically use English language. However, without direct confirmation from the text, I cannot definitively state that the results are reported only on English data.",0,0.0,8
+e8f969ffd637b82d04d3be28c51f0f3ca6b3883e,edge_order,7,"The evaluation methods used include the ROGUE metric, specifically focusing on Recall, Precision, and scores for ROGUE-1, ROGUE-2, and ROGUE-L. These metrics are used to compare the summaries generated by different models against a reference summary.",0,0.4583,7
+79413ff5d98957c31866f22179283902650b5bb6,edge_order,4,"The dataset used for evaluating the tag recommendation approaches includes:
+
+1. Amazon review keywords extracted from the Amazon review texts.
+2. Editor tags from the e-book annotations.
+3. Amazon search terms collected from search query logs.
+
+These datasets were combined to evaluate the quality of the tag recommendation approaches from different perspectives.",0,0.3103,7
+6a219d7c58451842aa5d6819a7cdf51c55e9fc0f,edge_order,4,"The document does not specify any particular domains covered in the CoVoST corpus. It mentions that the corpus is diverse with over 11,000 speakers and over 60 accents, but it does not detail the specific domains covered. Therefore, based on the information provided, we cannot determine the domains covered",0,0.2,7
+f85f2a532e7e700d9f8f9c09cd08d4e47b87bdd3,edge_order,4,"The goal of investigating NLP gender bias specifically in the news broadcast domain and Anchor role is to understand how gender disparities in these roles impact the performance of automatic speech recognition (ASR) systems. By analyzing the gender representation in French broadcast corpora, particularly focusing on the Anchor role, the study aims to identify whether gender",0,0.1892,7
+2c59528b6bc5b5dc28a7b69b33594b274908cca6,edge_order,1,"A semicharacter architecture refers to a type of neural network model designed to handle words with misspelled characters. Specifically, the semi-character RNN (ScRNN) architecture described in the provided documents is a variant of the Recurrent Neural Network (RNN) that processes a sentence of words with missp",0,0.3077,8
+de3b1145cb4111ea2d4e113f816b537d052d9814,edge_order,5,"The baseline approach used in the experiment is described in Document [5]. Specifically, it compares the proposed method to two other approaches:
+
+1. **Wang et al.** - This approach uses over 5 million tweets, including one of 131 emotional hashtags based on Parrott's three-level categorization of",1,0.2424,7
+56b034c303983b2e276ed6518d6b080f7b8abe6a,edge_order,1,"Three datasets are used in the experiments: FSD, Twitter, and Google datasets. Specifically:
+
+- **FSD dataset**: Contains 2,453 tweets annotated with 20 events.
+- **Twitter dataset**: Collected from tweets published in December 2010, containing 1,00",1,0.2632,7
+23e16c1173b7def2c5cb56053b57047c9971e3bb,edge_order,3,The state-of-the-art deep neural network model used in this paper is a Conditional Random Field (CRF) model. The paper integrates a boundary assembling method with this CRF model for Named Entity Recognition (NER) in Chinese social media text.,0,0.0556,8
+e48e750743aef36529fbea4328b8253dbe928b4d,edge_order,5,"Based on the information provided in the documents, the dev data set was used in the competition. Specifically, it mentions:
+
+""The dev data set BIBREF19 in the competition was small hence, the train and dev sets were merged to perform 10-fold cross validation.""
+
+So, the dataset used for the competition",0,0.0426,8
+d98847340e46ffe381992f1a594e75d3fb8d385e,edge_order,7,"For recognizing question entailment (RQE), the document mentions the use of several machine learning and deep learning methods. Specifically, it states:
+
+- In the scope of SemEval 2016 and 2017, supervised Logistic Regression was used to achieve good performance. This system achieved a MAP of",1,0.0952,7
+8f16dc7d7be0d284069841e456ebb2c69575b32b,edge_order,7,"In the experiments, various versions of LiLi are used as baselines. Specifically:
+
+- **Single**: This version trains a single prediction model for all test relations.
+- **Sep**: This version does not transfer past learned weights, meaning it disables the lifelong learning mechanism.
+- **F-th**: This version uses a fixed",1,0.3333,7
+7d2f812cb345bb3ab91eb8cbbdeefd4b58f65569,edge_order,4,"According to the provided documents, two pairs of ERPs previously identified in the literature as being related to each other benefit from joint training:
+
+1. LAN+P600
+2. ELAN+P600
+
+These relationships were found to be suggestive through the use of multitask learning, indicating that these",0,0.0759,7
+f2155dc4aeab86bf31a838c8ff388c85440fce6e,edge_order,1,"Based on the provided information, the method incorporating shallow syntactic features does not seem to significantly help in improving the performance of sentiment classification tasks. Specifically, the document states:
+
+""On sentiment classification, chunk features are slightly harmful on average (but variance is high); mSynC again performs similarly to ELMo-transformer.""",0,0.0,7
+9da1e124d28b488b0d94998d32aa2fa8a5ebec51,edge_order,1,"Previous state-of-the-art results refer to the best performance achieved by existing methods in the field of Named Entity Recognition (NER) for Chinese social media text. According to the document, the integration of the boundary assembling method with the state-of-the-art LSTM model resulted in a 2% absolute improvement over these current state-of",0,0.0917,8
+81588e0e207303c2867c896f3911a54a1ef7c874,edge_order,2,"The datasets consist of two subsets: Friends and EmotionPush. The Friends dataset comes from the scripts of the Friends TV sitcom, while the EmotionPush dataset is made up of Facebook messenger chats. Both subsets include 1,000 English dialogues, and each dialogue can be further divided into a few consecutive",1,0.2449,7
+5daeb8d4d6f3b8543ec6309a7a35523e160437eb,edge_order,1,"The tweets are in English. This is indicated by the mention of ""OLID"" (Offensive Language Identification Dataset) in the abstract, which refers to a new dataset with tweets annotated for offensive content using a fine-grained three-layer annotation scheme. Additionally, the document mentions that OLID is the official dataset of the",1,0.0465,7
+1ed49a8c07ef0ac15cfa6b7decbde6604decbd5b,edge_order,1,The approach described achieves state of the art results on the Multi30K dataset.,0,0.1667,7
+2c78993524ca62bf1f525b60f2220a374d0e3535,edge_order,2,"The document does not explicitly mention the sources of the datasets. It focuses on the performance and improvements of the clustering framework across different languages and the contributions of various features, but does not provide information about the origins of the datasets used.",0,0.0,8
+f428618ca9c017e0c9c2a23515dab30a7660f65f,edge_order,6,"The document compares several machine learning based approaches for Bengali question classification. Specifically, it discusses the performance and computational complexity of the following classifiers:
+
+1. Support Vector Machine (SVM)
+2. Support Vector Machines and Maximum Entropy Model
+3. Naive Bayes
+4. Stochastic Gradient Descent (SG",1,0.2899,7
+d201b9992809142fe59ae74508bc576f8ca538ff,edge_order,4,"Based on the provided documents, the graph representation itself is not explicitly described as being supervised. However, there are mentions of pre-training processes that involve supervision:
+
+1. **GRAM (Graph Representation Model)**: It uses an attention mechanism to represent medical concepts based on their ancestors in the medical ontology. While it doesn't specify",0,0.2785,7
+26327ccebc620a73ba37a95aabe968864e3392b2,edge_order,4,"They look at several aspects of conversation flow, including:
+
+1. **Talking Points**: Identifying ideas that form the basis of a side's stance on the motion. They distinguish between a side's own talking points and the opposing talking points.
+
+2. **Self-Coverage and Opponent-Coverage**: Quantifying",0,0.2041,7
+bc84c5a58c57038910f7720d7a784560054d3e1a,edge_order,5,"The corpus, CoVoST, includes translations from 11 languages into English. These languages are:
+
+- French (Fr)
+- German (De)
+- Dutch (Nl)
+- Russian (Ru)
+- Spanish (Es)
+- Italian (It)
+- Turkish (Tr)
+- Persian (Fa)
+- Swedish",0,0.6538,7
+b0d66760829f111b8fad0bd81ca331ddd943ef41,edge_order,4,"Future work plans include improving the sensationalism scorer and investigating the applications of dynamic balancing methods between Reinforcement Learning (RL) and Maximum Likelihood Estimation (MLE) in text generation. Specifically, the authors suggest exploring how to enhance the sensationalism scorer and examining the potential of methods that dynamically balance RL and MLE in",1,0.3662,7
+bd5bd1765362c2d972a762ca12675108754aa437,edge_order,1,"This model improves upon the state-of-the-art in implicit discourse relation recognition on the PDTB dataset. Specifically, it achieves a macro F1-score of 48.82%, which is better than the best previous system (BIBREF19) by 1 percentage point and outperforms previous neural tensor",0,0.5526,8
+b3d01ac226ee979e188a4141877a6d2a5482de98,edge_order,4,"Non-expert annotators, when engaged in a gamified adversarial setting, have been found to be remarkably creative at identifying and exploiting weaknesses in current state-of-the-art NLI models. They are capable of devising examples that cause these models to predict the wrong label, even when another person would correctly classify them.",0,0.24,7
+2eb9280d72cde9de3aabbed993009a98a5fe0990,edge_order,7,"Based on the information provided, the dataset consists of 13,939 questions. Of these, 13,939 questions are used in the final dataset, with 3,827 of them requiring commonsense knowledge (i.e., 27.4%). The dataset is split",1,0.0645,7
+8c852fc29bda014d28c3ee5b5a7e449ab9152d35,edge_order,3,"In the experiment, the following models are used:
+
+1. **CNN System**: Achieved a higher performance with a macro-F1 score of 0.69.
+2. **BiLSTM Model**: Adapted from the sentiment analysis system and modified to predict offensive labels. It consists of an input embedding layer,",0,0.0851,7
+22ccee453e37536ddb0c1c1d17b0dbac04c6c607,edge_order,1,"Based on the information provided in the documents, the training data was translated into Spanish from English. No other languages are mentioned as being translated into Spanish for this particular study.",1,0.069,7
+74e866137b3452ec50fb6feaf5753c8637459e62,edge_order,2,The manual Pyramid scores used in the study are derived from the pyramid scoring framework applied to the gold human-written summaries. These scores organize the content units in the summaries into a pyramid structure where higher tiers represent higher importance. The effectiveness of the evaluation metrics is evaluated by comparing their correlations with these manual Pyramid scores.,0,0.1538,7
+fd753ab5177d7bd27db0e0afc12411876ee607df,edge_order,1,"The baseline system for both the Sentence-Level Classification (SLC) task and the Fragment-Level Classification (FLC) task was a very simple logistic regression classifier. This baseline represented the input instances with a single feature: the length of the sentence. It performed poorly compared to the actual submissions, as shown in the tables provided",0,0.4638,7
+88bf368491f9613767f696f84b4bb1f5a7d7cb48,edge_order,2,"The professional translation introduces the artifacts in the context of cross-lingual transfer learning. Specifically, the study found that translating the premise and the hypothesis independently can reduce the lexical overlap between them, which current models are highly sensitive to. This indicates that the translation process itself, rather than just machine translation, can introduce these subtle",0,0.0,7
+aa6d956c2860f58fc9baea74c353c9d985b05605,edge_order,7,"For the summarization task, the evaluation metrics used were the ROUGE (Recall-Oriented Understudy for Gisting Evaluation) unigram score. This metric was employed to compare the performance of the auto-generated summaries produced by the ILP-based summarization algorithm with the corresponding manual summaries for a dataset of 1",1,0.1429,7
+54830abe73fef4e629a36866ceeeca10214bd2c8,edge_order,1,"The study utilized LDA (Latent Dirichlet Allocation) and Gibbs sampling algorithms to evaluate ISWC (International Semantic Web Conference) and WWW (World Wide Web Conference) conference publications from the DBLP website. Specifically, they applied LDA to perform topic modeling and Gibbs sampling to approximate and infer the parameters of L",0,0.3158,7
+f0b1d8c0a44dbe8d444a5dbe2d9c3d51e048a6f6,edge_order,5,"Based on the information provided, the proposed model ALOHA performs better than the baselines, particularly when HLAs (Human Level Attributes) are used. Specifically, the document mentions that ALOHA achieves a performance that is closer to human performance compared to the baselines. 
+
+For instance, the Pearson correlation value of",0,0.0294,7
+43eecc576348411b0634611c81589f618cd4fddf,edge_order,3,"Based on the document, the following GAN models were used as baselines to compare against the proposed ARAML model:
+
+1. MLE (Maximum Likelihood Estimation): A RNN model trained with MLE objective.
+2. SeqGAN: The first text GAN model that updates the generator with policy gradient based",1,0.0833,8
+3cd185b7adc835e1c4449eff81222f5fc15c8500,edge_order,5,"The authors detect spammers using a novel spammer classification approach based on Latent Dirichlet Allocation (LDA), a topic model. Specifically, they extract both local and global information from the topic distribution patterns of users' tweets. Here’s how the process works:
+
+1. **Topic Modeling**: Each user's historical",0,0.2264,8
+e2e977d7222654ee8d983fd8ba63b930e9a5a691,edge_order,5,They use connectionist bi-directional recurrent neural networks (connectionist bi-directional RNNs) in their experiments. These models are especially suited for sentence classification tasks as they combine all intermediate hidden layers for their final decision.,0,0.0,8
+fde700d5134a9ae8f7579bea1f1b75f34d7c1c4c,edge_order,2,"The speech was collected through an Android application that respondents installed on their personal devices. Each respondent recorded several phrases in different sessions using this application. The Android application performed various checks on each utterance; if it passed all the checks, the respondent was directed to record the next phrase. This process ensured that only utterances meeting",1,0.2373,7
+c88a846197b72d25e04ec55f00ee3e72f655504c,edge_order,4,They use the newly released UN General Debate Corpus (UNGD) which contains every country statement in the UN General Debate between 1970 and 2014.,0,0.25,7
+4907096cf16d506937e592c50ae63b642da49052,edge_order,2,"The authors present two examples to illustrate the difficulties presented by the context-dependent nature of online aggression:
+
+1. **Example 1**: 
+   - **Tweet (1)**: ""I hate when I'm sitting in front of the bus and somebody with a wheelchair gets on.""
+   - **Tweet (2)**: """,0,0.0889,7
+c8541ff10c4e0c8e9eb37d9d7ea408d1914019a9,edge_order,1,"For South African languages LID, the datasets employed include:
+
+1. The DSL 2015 & DSL 2017 shared tasks datasets.
+2. The JW300 parallel corpus, which covers over 300 languages with around 100 thousand parallel sentences per language pair on average",1,0.3043,7
+c17b609b0b090d7e8f99de1445be04f8f66367d4,edge_order,4,"The provided documents do not contain specific information about the ROUGE scores achieved by the BertSum model. ROUGE scores are typically reported in experimental results sections, comparing the model's summaries to reference or gold summaries. However, the details of the ROUGE scores are not included in the given excerpts. To find the ROUGE",0,0.0506,7
+307e8ab37b67202fe22aedd9a98d9d06aaa169c5,edge_order,4,"Based on the information provided, the paper does not explicitly report the performance of a baseline model on South African languages LID. The document mentions that the proposed LID algorithm is evaluated against recent approaches using existing test sets from previous works on South African languages as well as the Discriminating between Similar Languages (DSL) shared tasks",0,0.0,7
+c571deefe93f0a41b60f9886db119947648e967c,edge_order,5,"The primary dataset used in this study is the 55,177 discharge summary reports in the MIMIC database. Additionally, the Unified Medical Language System (UMLS) was referenced for concept unique identifiers (CUIs) to assess clinically relevant concepts in the discharge summaries. The MIMIC database contains",0,0.0,8
+9a8b9ea3176d30da2453cac6e9347737c729a538,edge_order,7,"Based on the experiments conducted, the performance results of the models are as follows:
+
+- **Hybrid NER Model**:
+  - On synthesized queries: F1 score of 0.995.
+  - On clinical notes (i2b2 data): F1 score of 0.948",0,0.6087,7
+d3093062aebff475b4deab90815004051e802aa6,edge_order,3,"The document mentions several baselines that are compared with the UTCNN model:
+
+1. **Majority**: Yields good performance on the neutral class due to the dataset being highly biased towards the neutral class.
+2. **SVM models**: Perform well on the supportive (Sup) and neutral (Neu) classes but",0,0.1667,7
+b9d07757e2d2c4be41823dd1ea3b9c7f115b5f72,edge_order,3,The ancient Chinese dataset comes from 1.7K bilingual ancient-modern Chinese articles collected from the internet. A significant portion of the ancient Chinese data used in the dataset originates from ancient Chinese history records in several dynasties (approximately 1000BC-200BC) and articles written by celebrities,0,0.5818,8
+9ecde59ffab3c57ec54591c3c7826a9188b2b270,edge_order,4,"Based on the provided documents, several modern MRC gold standards are analyzed in this framework:
+
+1. **SQuAD (Stanford Question Answering Dataset)** - Although mentioned as a dataset that is considered ""solved"" due to its high performance surpassing human performance, the analysis still applies to it.
+2.",0,0.0635,7
+18942ab8c365955da3fd8fc901dfb1a3b65c1be1,edge_order,7,"The hotel reviews are from the TripAdvisor website, as indicated in the provided documents. Specifically, the reviews were extracted from TripAdvisor and originally proposed in references BIBREF10 and BIBREF11.",1,0.0769,7
+b1bc9ae9d40e7065343c12f860a461c7c730a612,edge_order,7,"The document discusses the development of a variety of ShapeWorldICE datasets, which are used in this work. These datasets are categorized into three main types of captioning tasks:
+
+1. **Existential Descriptions**: Examines whether a certain object is present in an image.
+2. **Spatial Descriptions**: Identify spatial relationships",0,0.1429,7
+bd419f4094186a5ce74ba6ac1622b24e29e553f4,edge_order,1,"The baseline models performed poorly compared to the human performance. Specifically, the best baseline model, NO-MOVE, reached an accuracy of 30.3% on single sentences and 0.3% on complete paragraphs. The human performance, serving as an upper bound, reached above 80% accuracy on paragraph",1,0.4583,7
+5f2bade0881c719ab026bc2e2962e2ada96cdb25,edge_order,4,"Yes, the document mentions experiments with GluonCV/NLP. Specifically, it states:
+
+""We also evaluate popular or state-of-the-art models on standard benchmark data sets. In the experiments, we compare model performance between GluonCV/NLP and other open source implementations with Caffe, Caffe2, The",1,0.0526,6
+9a05a5f4351db75da371f7ac12eb0b03607c4b87,edge_order,4,"The experiments were conducted on two public datasets:
+
+1. Europarl BIBREF31
+2. MultiUN BIBREF32
+
+These datasets contained multi-parallel evaluation data to assess the zero-shot performance.",1,0.2963,7
+dac087e1328e65ca08f66d8b5307d6624bf3943f,edge_order,5,"No, this paper does not introduce an unsupervised approach to spam detection using LDA. Instead, it utilizes LDA as a supervised method for spammer classification. Specifically, the paper employs LDA to model the topic distributions of documents (tweets) and then extracts topic-based features from these models to differentiate between legitimate",1,0.0426,8
+b9d168da5321a7d7b812c52bb102a05210fe45bd,edge_order,3,"Based on the information provided in the documents, there is no explicit mention of whether the model uses attention mechanisms or not. The text primarily discusses the architecture and training details of the model but does not specifically address attention mechanisms. Therefore, I cannot definitively state whether the model has attention or not.",0,0.0,7
+9a9d225f9ac35ed35ea02f554f6056af3b42471d,edge_order,1,"Textual patterns are extracted from an annotated corpus. These patterns represent known incorrect sequences from the corpus, capturing transformations from incorrect phrases to their correct counterparts. Specifically, these patterns are formed by aligning the original and corrected sentences in the corpus, identifying short transformation patterns in the form of `(incorrect phrase, correct phrase)`.",0,0.0727,8
+d64383e39357bd4177b49c02eb48e12ba7ffd4fb,edge_order,3,"KAR is an end-to-end Machine Reading Comprehension (MRC) model. It is designed to read passages and answer relevant questions by integrating the neural networks of MRC models with the general knowledge of human beings. Specifically, KAR uses a data enrichment method based on WordNet to extract inter-word semantic connections",0,0.0408,8
+5a81732d52f64e81f1f83e8fd3514251227efbc7,edge_order,4,"The study uses an annotated Twitter dataset that was constructed based on a hierarchical model of depression-related symptoms. This dataset contains 9,473 annotations for 9,300 tweets, where each tweet is annotated as either no evidence of depression or evidence of depression, and if evidence of depression, it is further",0,0.4194,7
+78536da059b884d6ad04680baeb894895458055c,query_both_ends,4,"Based on the provided search results, there is no explicit mention of baseline values or performance metrics for comparison against. However, the document does provide comparative results for the models tested:
+
+- **Single Dataset Training:**
+  - Speculation Cue Detection:
+    - BF (BioScope Full Papers): 0.42 F",0,0.0,7
+4944cd597b836b62616a4e37c045ce48de8c82ca,query_both_ends,4,"The transfer learning tasks evaluated in the provided documents include:
+
+1. MR (Sentiment prediction for movie reviews snippets on a five star scale)
+2. CR (Sentiment prediction of customer product reviews)
+3. SUBJ (Subjectivity prediction of sentences from movie reviews and plot summaries)
+4. MPQA (Phrase level",1,0.5586,7
+5913930ce597513299e4b630df5e5153f3618038,query_both_ends,4,"Their model, the adaptively sparse Transformer, improves interpretability compared to softmax transformers through several key mechanisms:
+
+1. **Adaptive Sparsity**: Unlike softmax transformers where all attention heads assign non-zero weights to all context words, the adaptively sparse Transformer allows attention heads to dynamically adjust their sparsity based on the context.",0,0.1667,7
+cd32a38e0f33b137ab590e1677e8fb073724df7f,query_both_ends,4,"Based on the information provided in the documents, the paper does not explicitly mention exploring any specific languages. The focus appears to be on developing methods for generating artificial errors in written text and using those errors to train error detection models. The documents discuss various techniques such as pattern extraction, machine translation, and syntactic patterns, but",0,0.0,7
+660284b0a21fe3801e64dc9e0e51da5400223fe3,query_both_ends,4,"This approach, known as GM$\_$KL, compares favorably to other word sense disambiguation (WSD) approaches that employ word embeddings. Specifically, when evaluated on benchmark datasets like the SCWS (SemCor Word Similarity) dataset, GM$\_$KL demonstrates superior performance compared to two other methods:",0,0.1923,7
+fff5c24dca92bc7d5435a2600e6764f039551787,query_both_ends,4,"Based on the provided documents, the StackExchange dataset was built by using questions with titles as source texts and user-assigned tags as target keyphrases. Specifically:
+
+1. **Source Texts**: Questions on StackExchange were used as the source texts.
+2. **Target Keyphrases**: User-assigned tags were",0,0.1887,8
+b1cf5739467ba90059add58d11b73d075a11ec86,query_both_ends,4,"Based on the information provided in the documents, it does not explicitly state whether results are reported only in English. The documents do not mention any limitations or exclusions regarding the reporting language. Therefore, we cannot definitively conclude that results are reported only on English. However, since no contrary evidence is presented, it's reasonable",0,0.0,8
+ee417fea65f9b1029455797671da0840c8c1abbe,query_both_ends,4,"Based on the provided documents, it appears that off-the-shelf NLP systems are not primarily used to build the assistant. Instead, the documents suggest a mix of approaches:
+
+1. **Rule-Based Approaches**: Many industrially deployed dialogue systems still use manual features or handcrafted rules for tasks like intent classification, slot",0,0.0,7
+52f9cd05d8312ae3c7a43689804bac63f7cac34b,query_both_ends,4,"Based on the provided documents, there is no direct hypothesis made by the authors regarding humans' robustness to noise being due to their general knowledge. The focus of the papers seems to be on enhancing machine reading comprehension models (MRC) by integrating general knowledge into their architecture. 
+
+Specifically, the papers discuss methods to",0,0.0,8
+bc730e4d964b6a66656078e2da130310142ab641,query_both_ends,4,"Based on the provided documents, the type of classifiers used in the event detection model described in the research appear to be probabilistic models. Specifically, the document mentions a probabilistic model that infers keyword expectations and trains the target model simultaneously. This model is designed to handle the challenge of generating negative labels for model training,",1,0.08,7
+b8d0e4e0e820753ffc107c1847fe1dfd48883989,query_both_ends,4,"Based on the provided documents, it appears that the approach described uses adjacent entity mentions but does not exclusively rely on them. Here’s a breakdown of the relevant information:
+
+1. **Candidate Generation**: The documents mention using ""adjacent mentions"" and ""neighbor mentions"" to generate candidate entities. This suggests that the system considers",0,0.12,7
+dfca00be3284cc555a6a4eac4831471fb1f5875b,query_both_ends,4,"The testing dataset for the described study consists of around 15 samples per term-sense pair. Specifically, the document mentions that ""Eventually, we have a balanced testing dataset, where each term-sense pair has around 15 samples for testing (on average, each pair has 14.56 samples",0,0.3137,8
+7b4fb6da74e6bd1baea556788a02969134cf0800,query_both_ends,4,"Based on the provided documents, there is no explicit mention of training the model starting from a checkpoint. The documents discuss various aspects of pre-training and fine-tuning techniques but do not specifically address whether the model starts training from a checkpoint or not. Therefore, we cannot definitively conclude from the given information whether the model is",1,0.0408,8
+41b70699514703820435b00efbc3aac4dd67560a,query_both_ends,4,"Based on the provided documents, the dataset described is primarily about divorce proceedings, which fall under the civil field. The document mentions that the dataset is built specifically for evaluating judgment prediction models in divorce proceedings, noting that these proceedings involve multiple types of pleas such as seeking divorce, custody of children, compensation, and maintenance.",1,0.0392,8
+7f207549c75f5c4388efc15ed28822672b845663,query_both_ends,4,"Based on the information provided in the documents, the training time for SBERT (Sentence-BERT) can vary depending on the model architecture and the specific training objectives. However, the document does not provide a direct answer to how much time SBERT specifically takes to train. 
+
+From the details given, we know that training",0,0.0,7
+b6f15fb6279b82e34a5bf4828b7b5ddabfdf1d54,query_both_ends,4,"Based on the provided documents, the authors compare their proposed cross-lingual pretraining based transfer approach with several existing approaches:
+
+1. **Pivoting**: A strong baseline in the zero-shot scenario where multilingual NMT systems often fail to beat.
+2. **Multilingual NMT (MNMT)**: Systems",0,0.1463,7
+d9412dda3279729e95fcb35cbed09e61577a896e,query_both_ends,4,"Based on the provided search results, specific evaluation metrics are not explicitly listed or described. However, the context suggests that evaluation metrics were used in the experiments conducted. 
+
+From Document [4], there is mention of manual checks and filtering processes being performed on the extracted articles, ensuring their quality. Additionally, Document [5]",0,0.0377,8
+ceb767e33fde4b927e730f893db5ece947ffb0d8,query_both_ends,4,"They labeled topics in the history of present illness (HPI) notes, including:
+
+1. Demographics
+2. Diagnosis history
+3. Symptoms/signs
+
+These topics were manually annotated using the software Multi-document Annotation Environment (MAE) by eight annotators. The goal was to understand which sections of the discharge",0,0.1455,7
+6ecb69360449bb9915ac73c0a816c8ac479cbbfc,query_both_ends,4,"Based on the provided search results, Macaw supports multiple modalities for interactions. Specifically, the key points indicating supported modalities are:
+
+1. **Multi-modal interactions**: The document mentions that Macaw supports ""multi-turn, multi-modal, and mixed-initiative interactions."" This suggests that it can handle various types of input",0,0.0,7
+0a5ffe4697913a57fda1fd5a188cd5ed59bdc5c7,query_both_ends,4,"The languages explored in the studies discussed are:
+
+1. Bulgarian
+2. Croatian
+3. Czech
+4. Danish
+5. English
+6. French
+7. German
+8. Indonesian
+9. Italian
+10. Norwegian
+11. Persian
+12. Polish
+13. Portuguese",1,0.5417,7
+ee2c9bc24d70daa0c87e38e0558e09ab97feb4f2,query_both_ends,4,"Based on the information provided in the documents, it does not explicitly state that active learning is used to create the dataset. The process described involves collecting data through crowdsourced workers who write hypotheses based on given contexts and labels. The workers are then asked to provide hypotheses that cause the model to misclassify the label, and these",0,0.0,7
+0602a974a879e6eae223cdf048410b5a0111665e,query_both_ends,4,"Based on the provided search results, the approach described in the document appears to outperform the following baseline approaches:
+
+1. **K-means**: A well-known data clustering algorithm implemented using the sklearn toolbox, which represents documents using bag-of-words weighted by TF-IDF.
+   
+2. **LEM (Bayesian Modeling",1,0.1,8
+b14217978ad9c3c9b6b1ce393b1b5c6e7f49ecab,query_both_ends,4,"Based on the information provided in the documents, the conflict method is tested on tasks that involve modeling the relationship between two sequences, particularly focusing on contrasting relationships rather than just matching ones. Specifically:
+
+1. **Quora Duplicate Question Pair Detection**: This task involves detecting duplicate question pairs. The document mentions that the model with both",1,0.25,8
+867290103f762e1ddfa6f2ea30dd0a327f595182,query_both_ends,4,"Based on the information provided in the documents, there is no specific mention of Chinese datasets being used in the experiments described. The text primarily discusses the performance of grammar induction models on English and mentions that the approach was tested on standard benchmarks for English and Chinese. However, it does not detail the specific Chinese datasets utilized.",0,0.0909,7
+5cc2daca2a84ddccba9cdd9449e51bb3f64b3dde,query_both_ends,4,"Based on the information provided in the documents, there are no specific details about the exact models used for the baseline of the three NLP tasks (speech recognition, speech synthesis, and machine translation) in the Mapudungun language. However, it is mentioned that ""portions of our resource have been used in early",0,0.1944,7
+9176d2ba1c638cdec334971c4c7f1bb959495a8e,query_both_ends,4,"Based on the provided documents, there are multiple source and target domains mentioned:
+
+1. **Cross-Domain Sentiment Classification**:
+   - **Source Domain**: The document mentions a source domain where a sentiment classifier is initially trained.
+   - **Target Domain**: The target domain is where the classifier needs to generalize its predictions",0,0.2985,7
+a712718e6596ba946f29a99838d82f95b9ebb1ce,query_both_ends,4,"When sentence representation is enhanced with topic information, improvements in small-scale unbalanced datasets are significant. According to the provided document, the inclusion of topic information leads to substantial enhancements in model performance. Specifically, the document mentions that the proposed neural topic-attention model achieved notable improvements over baseline models. 
+
+For instance, when combining",0,0.1159,8
+d46c0ea1ba68c649cc64d2ebb6af20202a74a3c7,query_both_ends,4,"Clipping negative PMI (Negative PMI or \(\mathit{\texttt{-}PMI}\)) at zero, commonly known as Positive PMI (\(\mathit{PPMI}\)), introduces several disadvantages:
+
+1. **Loss of Scale Information**: As mentioned in the document, normalizing \(\math",0,0.0,7
+e35c2fa99d5c84d8cb5d83fca2b434dcd83f3851,query_both_ends,4,"The dataset was obtained through the following steps:
+
+1. **Non-factual Accounts**: They used a list of 180 Twitter accounts from Document [4], which were annotated as containing fake news types such as clickbait, propaganda, and hoax. These accounts were filtered to exclude those labeled as satire, as",0,0.2807,7
+8b0abc1907c2bf3e0256f8cf85e0ba66a839bd92,query_both_ends,4,"Based on the provided documents, none of the pipeline components mentioned are explicitly stated to be based on deep learning models. The documents describe various natural language processing (NLP) tools and techniques being used in the pipeline, including part-of-speech tagging, named entity recognition, dependency parsing, semantic role labeling, and subject-",0,0.0,7
+1b1a30e9e68a9ae76af467e60cefb180d135e285,query_both_ends,4,"Based on the information provided in the documents, the dataset created for the dialogue comprehension system consists of 353 conversations from 40 speakers. However, the exact size of the dataset in terms of the number of samples is not explicitly stated. 
+
+From Document [4], we know that the dataset comprises 3",0,0.1875,7
+2dbf6fe095cd879a9bf40f110b7b72c8bdde9475,query_both_ends,4,"The hierarchical modelling approach used in the context of exponential family embeddings (efe) and its extension, structured exponential family embeddings (sefe), involves tying the individual group-specific embedding vectors together through a global embedding structure. Specifically, the hierarchical embedding structure ties the group-specific embedding vectors to a set of global embedding vectors.",0,0.1923,7
+1522ccedbb1f668958f24cca070f640274bc2549,query_both_ends,4,"The proposed evaluation for this task involves a combination of Likert-scale tasks and pairwise comparison tasks. 
+
+For the Likert-scale tasks:
+- Workers rate the importance of propositions on a Likert scale.
+- The average score from 5 workers is used as an estimate for the importance of each proposition.
+- The average agreement",0,0.0364,7
+127d5ddfabec5c58832e5865cbd8ed0978c25a13,query_both_ends,4,"Based on the provided documents, the term ""word-level baseline"" refers to a model that uses words as the fundamental units for representing and processing text. In this context, the word-level baseline is likely a traditional neural network language model (NNLM) that treats words as the basic units of language and assigns independent vectors to",0,0.1905,7
+f5e6f43454332e0521a778db0b769481e23e7682,query_both_ends,4,"Based on the provided documents, pivot-based baselines refer to methods that utilize a high-resource pivot language to facilitate translation between two low-resource languages. These baselines typically involve translating the source language to the pivot language and then translating the pivot language to the target language. Examples include:
+
+1. **Pivoting**: This",1,0.2414,7
+0ab3df10f0b7203e859e9b62ffa7d6d79ffbbe50,query_both_ends,4,"Based on the provided documents, there isn't a specific evaluation metric explicitly mentioned for the language identification (LID) task. However, the documents do provide information about various evaluation metrics and methods used in LID research. 
+
+For instance, Document [4] mentions that ""the stacked classifier is also tested against the results",0,0.0,7
+7ab9c0b4ceca1c142ff068f85015a249b14282d0,query_both_ends,4,"Based on the provided documents, it appears that WordNet is indeed incorporated into the model. Specifically, the following points indicate this incorporation:
+
+1. **Context-Gloss Pairs**: Documents [3], [4], and [6] mention the construction of ""context-gloss pairs"" where glosses from WordNet are",0,0.2353,7
+f94b53db307685d572aefad52cd55f53d23769c2,query_both_ends,4,"Based on the information provided in the documents, the calculation of variance from model outputs does not directly align with the specific methods discussed in the context of active learning for speech recognition. However, the concept of variance reduction is mentioned in relation to gradient-based methods like Expected Gradient Length (EGL), which is explored in the context",0,0.2222,7
+cb6a8c642575d3577d1840ca2f4cd2cc2c3397c5,query_both_ends,4,"Based on the provided documents, there is no explicit mention of pretrained embeddings being used in the model. The documents primarily discuss various aspects of the model's architecture, training details, and experimental results. Key points include:
+
+1. **Hyperparameter Tuning**: The embeddings of the top 20K words in the vocabulary",0,0.0,7
+06cc8fcafc0880cf69a2514bb7341642b9833041,query_both_ends,4,"Based on the information provided in the documents, there is no specific mention of the exact size of the real-world civil case dataset used for the study. The documents discuss the construction of a dataset for experiments but do not provide details about its size. They do mention that the dataset was constructed to address the challenge of predicting judgments",0,0.0377,8
+cb77d6a74065cb05318faf57e7ceca05e126a80d,query_both_ends,4,"Based on the information provided, the baseline refers to the initial or starting point against which the performance of various models is measured. Specifically, in the context of the document:
+
+1. **Model Performance Evaluation**: The document mentions that the F1 score is used to evaluate the performance of different models. Initially, without using a",0,0.0,7
+4ac2c3c259024d7cd8e449600b499f93332dab60,query_both_ends,4,"Based on the provided documents, there is no explicit statement that the results are reported only on English data. The documents discuss event detection on Twitter microposts, mentioning specific datasets like ""CyberAttack"" and ""PoliticianDeath,"" but do not specify the language of the data. 
+
+However, the text mentions",0,0.0,8
+e8f969ffd637b82d04d3be28c51f0f3ca6b3883e,query_both_ends,4,"Based on the provided search results, several evaluation methods are used in the evaluation of the summarization models:
+
+1. **ROGUE (Recall-Oriented Understudy for Gisting Evaluation)**:
+   - ROGUE is used to evaluate the summaries generated by different models. It measures the similarity between the generated",0,0.087,7
+79413ff5d98957c31866f22179283902650b5bb6,query_both_ends,4,"The dataset used in the study appears to be a combination of two sources:
+
+1. **Editor Tags**: These are tags provided by editors for the e-books.
+2. **Amazon Search Terms**: These are search terms extracted from Amazon search query logs for the same e-books.
+
+Specifically, the document mentions collecting data from",0,0.2712,7
+6a219d7c58451842aa5d6819a7cdf51c55e9fc0f,query_both_ends,4,"The CoVoST corpus covers multiple domains, as indicated in the document. Specifically, it includes:
+
+- Common Voice (CoVo) speech recordings from 11 languages: French (Fr), German (De), Dutch (Nl), Russian (Ru), Spanish (Es), Italian (It), Turkish (Tr),",0,0.0976,7
+f85f2a532e7e700d9f8f9c09cd08d4e47b87bdd3,query_both_ends,4,"The goal of investigating NLP gender bias specifically in the news broadcast domain and the Anchor role is to understand and mitigate the impact of gender disparities on Automatic Speech Recognition (ASR) performance. Specifically, the investigation aims to:
+
+1. **Analyze Gender Representation**: Determine the proportion of men and women in French radio and",0,0.1972,7
+2c59528b6bc5b5dc28a7b69b33594b274908cca6,query_both_ends,4,"A semicharacter architecture is a type of neural network architecture designed to handle misspelled words in text. Specifically, it processes a sentence of words with misspelled characters, predicting the correct words at each step. 
+
+This architecture works by representing each input word as a concatenation of:
+1. A one",1,0.4643,8
+de3b1145cb4111ea2d4e113f816b537d052d9814,query_both_ends,4,"Based on the provided documents, there isn't a clear baseline method explicitly defined or compared against. However, several baseline approaches are mentioned:
+
+1. **Wang et al. (2017)**: This study uses a dataset of tweets labeled with emotional hashtags. They apply simple preprocessing steps, including converting text to",1,0.2353,7
+56b034c303983b2e276ed6518d6b080f7b8abe6a,query_both_ends,4,"The datasets used in the experiments include:
+
+1. **FSD Dataset**: A social media dataset containing 2,453 tweets annotated with 20 events. These tweets were filtered to exclude those mentioning events in fewer than 15 tweets.
+   
+2. **Twitter Dataset**: A social media dataset collected from",1,0.2174,7
+23e16c1173b7def2c5cb56053b57047c9971e3bb,query_both_ends,4,"The state-of-the-art deep neural network used in this paper is the Long Short-Term Memory (LSTM) model. Specifically, the paper integrates a boundary assembling method with the state-of-the-art LSTM model for Chinese word segmentation, and then uses the output of this model as feature input into a Conditional Random Field (",1,0.0909,8
+e48e750743aef36529fbea4328b8253dbe928b4d,query_both_ends,4,"Based on the provided documents, the dataset used for the EmoInt-2017 Shared Task on Emotion Intensity Estimation appears to be the dev data set. The documents mention that the dev data set was small, so the train and dev sets were merged to perform 10-fold cross-validation.",0,0.2222,8
+d98847340e46ffe381992f1a594e75d3fb8d385e,query_both_ends,4,"Based on the provided search results, several machine learning and deep learning methods have been used for Recognizing Question Entailment (RQE):
+
+1. **Logistic Regression**: This method has shown good performance across various datasets. It achieved the highest accuracy of 98.61% on the full Clinical-QE",1,0.093,7
+8f16dc7d7be0d284069841e456ebb2c69575b32b,query_both_ends,4,"Based on the provided documents, the baseline used in the experiments appears to be a single model that trains a single prediction model for all test relations (denoted as ""Single"" in the document). This baseline does not transfer knowledge from past tasks or use a lifelong learning mechanism. 
+
+Specifically, the text states:
+
+-",1,0.0714,7
+7d2f812cb345bb3ab91eb8cbbdeefd4b58f65569,query_both_ends,4,"Based on the provided documents, two pairs of ERPs from the literature that benefit from joint training are:
+
+1. **LAN+P600**
+2. **ELAN+P600**
+
+These pairs are mentioned in Document [2], which states, ""We find that two pairs of ERPs previously",0,0.0267,7
+f2155dc4aeab86bf31a838c8ff388c85440fce6e,query_both_ends,4,"Based on the provided document, the method incorporating shallow syntactic features did not help in improving the sentiment classification task. Specifically, the document states:
+
+""On sentiment classification, chunk features are slightly harmful on average (but variance is high); mSynC again performs similarly to ELMo-transformer. Overall, the performance differences",0,0.0,7
+9da1e124d28b488b0d94998d32aa2fa8a5ebec51,query_both_ends,4,"Previous state-of-the-art results for Named Entity Recognition (NER) in Chinese social media text were achieved with an overall F1 score of approximately 82%. This can be inferred from the abstract of Document [6], which states:
+
+""In this paper we integrate a boundary assembling step into the state-of-the-art LSTM model",0,0.1455,8
+81588e0e207303c2867c896f3911a54a1ef7c874,query_both_ends,4,"The datasets used in the experiments appear to come from multiple sources, as detailed in the provided documents. Here's a summary of the sources:
+
+1. **Friends Dataset**:
+   - **Source**: Scripts of all ten seasons of the Friends TV sitcom.
+   - **Pre-training**: Pre-trained using a Masked Language",1,0.15,7
+5daeb8d4d6f3b8543ec6309a7a35523e160437eb,query_both_ends,4,"Based on the information provided in the documents, the tweets are in English. This can be inferred from the following points:
+
+1. Document [4] mentions ""offensive tweets as profanity, insult, or abuse,"" suggesting that the tweets are in English.
+2. Document [5] discusses ""high in offensive content",1,0.0465,7
+1ed49a8c07ef0ac15cfa6b7decbde6604decbd5b,query_both_ends,4,"The approach described in the abstract achieves state-of-the-art results on the Multi30K dataset. This dataset is used to build and test the multimodal machine translation (MMT) models, which incorporate visual information to improve translation quality.",0,0.0606,7
+2c78993524ca62bf1f525b60f2220a374d0e3535,query_both_ends,4,"Based on the provided search results, there isn't a direct mention of specific datasets or their sources. However, the context suggests that the research involves multiple datasets across different languages, including English, and possibly other languages as well. The datasets are likely used for clustering news articles into related stories, considering the focus on online document",0,0.037,8
+f428618ca9c017e0c9c2a23515dab30a7660f65f,query_both_ends,4,"The document compares several machine learning based approaches for Bengali question classification. Specifically, it evaluates the following classifiers:
+
+1. Multi-Layer Perceptron (MLP)
+2. Naive Bayes Classifier (NBC)
+3. Support Vector Machine (SVM)
+4. Gradient Boosting Classifier (GBC)
+5",1,0.4762,7
+d201b9992809142fe59ae74508bc576f8ca538ff,query_both_ends,4,"Based on the provided documents, the graph representation is not explicitly stated to be supervised. However, there are several mentions of graph neural networks (GNNs) being used in various contexts, particularly for representing medical codes and their hierarchies within electronic health records (EHRs). 
+
+For example, the G-B",0,0.24,7
+26327ccebc620a73ba37a95aabe968864e3392b2,query_both_ends,4,"Based on the provided documents, the aspects of conversation flow that researchers and models typically look at include:
+
+1. **Discussion Points Adoption**: This involves how often a side adopts discussion points introduced by the opposing side. Winners are observed to adopt more discussion points from their opponents than losers during the discussion phase.
+
+2. **Talking",0,0.1639,7
+bc84c5a58c57038910f7720d7a784560054d3e1a,query_both_ends,4,"The corpus, CoVoST, includes speech data from 11 languages translated into English. These languages are:
+
+1. French (Fr)
+2. German (De)
+3. Dutch (Nl)
+4. Russian (Ru)
+5. Spanish (Es)
+6. Italian (It)
+7. Turkish (",0,0.4561,7
+b0d66760829f111b8fad0bd81ca331ddd943ef41,query_both_ends,4,"Based on the provided documents, there isn't any explicit mention of future work plans. The documents primarily focus on the development of a model to generate sensational headlines without labeled data, including details about the model architecture, training methods, and evaluation metrics. They discuss various models like Pointer-Gen, Pointer-Gen+RL-",0,0.1765,7
+bd5bd1765362c2d972a762ca12675108754aa437,query_both_ends,4,"Based on the provided document, the paragraph-level neural network model significantly improves upon the state-of-the-art in implicit discourse relation recognition on the PDTB dataset. Specifically, the document states:
+
+""The paragraph-level neural network model outperforms the best previous models for implicit discourse relation recognition on the PDTB dataset.""
+
+Additionally, it",0,0.325,8
+b3d01ac226ee979e188a4141877a6d2a5482de98,query_both_ends,4,"Based on the provided documents, non-expert annotators were found to be remarkably creative at identifying and exploiting weaknesses in current state-of-the-art NLI models. Specifically:
+
+1. **Adversarial Nature**: The research involved employing non-expert annotators as adversaries, encouraging them to find vulnerabilities that could fool the model",0,0.2286,7
+2eb9280d72cde9de3aabbed993009a98a5fe0990,query_both_ends,4,"Based on the information provided in the documents, the final dataset size is described as follows:
+
+- The dataset consists of 13,939 questions.
+- These questions are split into three sets:
+  - Training set: 9,731 questions on 1,470 texts
+  -",1,0.0606,7
+8c852fc29bda014d28c3ee5b5a7e449ab9152d35,query_both_ends,4,"Based on the information provided in the documents, the models used in the experiment include:
+
+1. **Linear SVM**: A simple model trained on word unigrams.
+2. **Bidirectional Long Short-Term Memory (BiLSTM)**: Adapted from a sentiment analysis system, this model consists of an input embedding layer",1,0.3462,7
+22ccee453e37536ddb0c1c1d17b0dbac04c6c607,query_both_ends,4,"Based on the information provided in the documents, the team translated data from English into Spanish. Specifically, they translated datasets from English into Spanish to augment their training set. No mention is made of translating data into any other languages.",1,0.0526,7
+74e866137b3452ec50fb6feaf5753c8637459e62,query_both_ends,4,"Manual Pyramid scores are used in the study to evaluate the effectiveness of various summarization evaluation metrics. These scores are derived from the pyramid scoring framework, where the content units in the gold human-written summaries are organized into a pyramid structure. The tiers of the pyramid represent different levels of importance, with higher tiers indicating higher importance.",0,0.1509,7
+fd753ab5177d7bd27db0e0afc12411876ee607df,query_both_ends,4,"Based on the information provided in the documents, the baseline for the task was a very simple logistic regression classifier for the Sentence-Level Classification (SLC) task. Specifically, for the SLC task, the baseline system represented the input instances with a single feature: the length of the sentence. 
+
+For the Fragment-Level Classification",0,0.4615,7
+88bf368491f9613767f696f84b4bb1f5a7d7cb48,query_both_ends,4,"Based on the provided documents, both professional translation and machine translation can introduce artifacts that affect the performance of cross-lingual models. Specifically:
+
+1. **Professional Translation**: The abstract mentions that ""such translation process can introduce subtle artifacts that have a notable impact in existing cross-lingual models."" It provides examples where translating",0,0.0,7
+aa6d956c2860f58fc9baea74c353c9d985b05605,query_both_ends,4,"Based on the information provided in Document [4], the evaluation metric used for the summarization task was the ROUGE-1 unigram score. Specifically, the summaries generated by the ILP-based approach were compared with the corresponding manual summaries using the ROUGE-1 unigram score. This score measures the overlap between the",0,0.0952,7
+54830abe73fef4e629a36866ceeeca10214bd2c8,query_both_ends,4,"Based on the provided documents, the authors utilized LDA (Latent Dirichlet Allocation) and Gibbs sampling to evaluate ISWC (International Semantic Web Conference) and WWW (World Wide Web Conference) publications. Specifically, they applied LDA to extract topics from the conference papers and then used Gibbs sampling as an evaluation parameter",0,0.3617,7
+f0b1d8c0a44dbe8d444a5dbe2d9c3d51e048a6f6,query_both_ends,4,"Based on the information provided, the performance difference between the proposed model (ALOHA) and the baselines can be quantified through several metrics mentioned in the documents. Specifically, the document states:
+
+- **Human Evaluation Scores**: 
+  - Human evaluation scores are higher for characters like Sheldon and Grissom, indicating",0,0.1212,7
+43eecc576348411b0634611c81589f618cd4fddf,query_both_ends,4,"Based on the provided search results, the GAN models used as baselines to compare against in your study include:
+
+1. **MLE (Maximum Likelihood Estimation)**: A RNN model trained with MLE objective.
+2. **SeqGAN**: The first text GAN model that updates the generator with policy gradient",1,0.0833,8
+3cd185b7adc835e1c4449eff81222f5fc15c8500,query_both_ends,4,"To detect spammers, particularly ""smart"" spammers who mimic legitimate users, researchers employ various techniques that leverage both content-based and structural features. Here’s how these methods work:
+
+1. **Behavioral Analysis**: Researchers like those at Twitter Inc. analyze user behavior and profile features to identify patterns that deviate from those",0,0.1,8
+e2e977d7222654ee8d983fd8ba63b930e9a5a691,query_both_ends,4,"Based on the provided documents, the variant of the recurrent neural network (RNN) they use is a connectionist bi-directional RNN. Specifically, the document mentions ""connectionist bi-directional RNNs"" and describes how these models are processed. They introduce a new architecture called ""connectionist bi-directional",0,0.0526,8
+fde700d5134a9ae8f7579bea1f1b75f34d7c1c4c,query_both_ends,4,"The speech was collected through a crowdsourcing approach using an Android application. Respondents installed the application on their personal devices and recorded several phrases in different sessions. The Android application conducted various checks on each utterance; if it passed all checks, the respondent was directed to the next phrase. This process ensured that only high-quality",1,0.25,7
+c88a846197b72d25e04ec55f00ee3e72f655504c,query_both_ends,4,"They use the UN General Debate Corpus (UNGD) released in 2011, which contains every country statement in the UN General Debate between 1970 and 2014. This dataset is described in Document [3] and Document [5], where it is mentioned that the authors draw",0,0.16,7
+4907096cf16d506937e592c50ae63b642da49052,query_both_ends,4,"The authors provide examples to illustrate the difficulties posed by the context-dependent nature of online aggression. They highlight two specific instances where the context of a tweet significantly changes its interpretation:
+
+1. **Example 1:**
+   - **Tweet (1):** ""I hate when I'm sitting in front of the bus and somebody",0,0.0784,7
+c8541ff10c4e0c8e9eb37d9d7ea408d1914019a9,query_both_ends,4,"For South African languages Language Identification (LID), several datasets have been employed in various studies. According to the documents provided:
+
+1. **DSL 2015 & DSL 2017 Shared Tasks Datasets**: These datasets consist of text sentences labeled by language. They contain 14 languages across",1,0.1961,7
+c17b609b0b090d7e8f99de1445be04f8f66367d4,query_both_ends,4,"Based on the information provided in the documents, there isn't a specific Rouge score mentioned for any particular model or summary. The documents discuss various aspects of summarization models, including Rouge scores, but do not provide a concrete Rouge score value for any model or summary. They do mention that the experimental results show that the Bert",0,0.0714,7
+307e8ab37b67202fe22aedd9a98d9d06aaa169c5,query_both_ends,4,"Based on the information provided in the documents, the paper does not explicitly report the performance of a baseline model on South African languages LID. The document primarily focuses on presenting a new hierarchical naive Bayesian and lexicon-based classifier for short text language identification (LID) and compares its performance against recent approaches using various datasets.",0,0.0,7
+c571deefe93f0a41b60f9886db119947648e967c,query_both_ends,4,"Based on the provided documents, several datasets were used in the research:
+
+1. **MIMIC Database**: 
+   - Document [1] mentions that the model was tested on 55,000 discharge summaries in the MIMIC database.
+   - Document [4] states that the study used a",0,0.0,8
+9a8b9ea3176d30da2453cac6e9347737c729a538,query_both_ends,4,"Based on the experiments described in the provided documents, the performance results for the entity tagging and term matching system developed for the clinical entity recognition (NER) task are quite impressive. Specifically:
+
+- **Hybrid NER Model**: This model achieved:
+  - A micro-F1 score of 0.995 on",0,0.4074,7
+d3093062aebff475b4deab90815004051e802aa6,query_both_ends,4,"Based on the provided documents, the baselines mentioned are:
+
+1. **Majority**: This model performs well on the neutral stance (Neu) class because the FBFans dataset is highly biased towards the neutral class.
+
+2. **SVM models**:
+   - SVM with n-gram or average word embedding",0,0.2381,7
+b9d07757e2d2c4be41823dd1ea3b9c7f115b5f72,query_both_ends,4,"The ancient Chinese dataset comes from a collection of 1.7K bilingual ancient-modern Chinese articles sourced from historical records and writings of the ancient Chinese period, spanning from about 1000BC to 200BC. These texts were gathered from the internet and include writings by celebrities of that era.",0,0.3729,8
+9ecde59ffab3c57ec54591c3c7826a9188b2b270,query_both_ends,4,"The document analyzes modern MRC gold standards, presenting findings about their characteristics and challenges. Specifically, the analysis reveals several key points regarding these gold standards:
+
+1. **Linguistic Complexity**: The analysis examines the linguistic complexity of the textual data and the reasoning and potential external knowledge required to obtain the expected answer.
+   
+2",0,0.0606,7
+18942ab8c365955da3fd8fc901dfb1a3b65c1be1,query_both_ends,4,"The hotel reviews in the dataset you're referring to are from the TripAdvisor website. Specifically, the dataset was extracted from a set of reviews originally proposed in BIBREF10 and BIBREF11, which were sourced from the TripAdvisor website.",1,0.0625,7
+b1bc9ae9d40e7065343c12f860a461c7c730a612,query_both_ends,4,"Based on the provided documents, the datasets used in this research include:
+
+1. **ShapeWorld ICE Datasets**: These are synthetic datasets developed within the ShapeWorld framework. They are designed to support various model inspections in terms of language construction, visual complexity, and reasoning ability. The ShapeWorld ICE datasets are categorized into three",0,0.0714,7
+bd419f4094186a5ce74ba6ac1622b24e29e553f4,query_both_ends,4,"Based on the information provided in the documents, the baseline models performed poorly compared to human performance. Specifically:
+
+- The best baseline model, NO-MOVE, achieved an accuracy of 30.3% on single sentences and 0.3% on complete paragraphs.
+- Human performance, which serves as an upper bound",1,0.449,7
+5f2bade0881c719ab026bc2e2962e2ada96cdb25,query_both_ends,3,"Yes, they do experiment with the toolkits. According to the provided documents, GluonCV/NLP is actively developed and includes experimental evaluations of popular or state-of-the-art models on standard benchmark datasets. This indicates that researchers and developers are continuously testing and refining the models within the toolkit to ensure they perform optimally",1,0.0426,6
+9a05a5f4351db75da371f7ac12eb0b03607c4b87,query_both_ends,4,"Based on the information provided in the documents, the datasets they experimented with include:
+
+1. **Europarl**: This dataset was used for evaluating their approach. They compared their results against several strong baselines on this dataset.
+   
+2. **MultiUN**: This dataset was also used for evaluation. They reported results specifically",1,0.0851,7
+dac087e1328e65ca08f66d8b5307d6624bf3943f,query_both_ends,4,"No, this paper does not introduce an unsupervised approach to spam detection. The paper utilizes the Latent Dirichlet Allocation (LDA) model, which is a supervised topic modeling technique. Specifically, the authors use the LDA model to compute the topic distribution for each user on a social network, particularly focusing",1,0.0476,8
+b9d168da5321a7d7b812c52bb102a05210fe45bd,query_both_ends,4,"Based on the provided search results, there is no explicit mention of attention mechanisms in the described model architecture. The system uses an encoder-decoder architecture over character sequences, where the context is encoded using forward and backward LSTMs. There is also an auxiliary objective for predicting MSD tags, but this does not involve attention mechanisms",0,0.0,7
+9a9d225f9ac35ed35ea02f554f6056af3b42471d,query_both_ends,4,"Based on the provided documents, the textual patterns are extracted using a method described in Document [5]. Specifically, the document outlines a method for generating artificial errors by extracting known incorrect sequences from a corpus of annotated corrections. Here's a summary of the key steps involved in this process:
+
+1. **Corpus Preparation**: The",0,0.1961,8
+d64383e39357bd4177b49c02eb48e12ba7ffd4fb,query_both_ends,4,"Based on the information provided in the documents, KAR is an end-to-end Machine Reading Comprehension (MRC) model. Specifically, it is described as a Knowledge Aided Reader, which means it integrates the neural networks of MRC models with the general knowledge of human beings. KAR explicitly uses the general",0,0.0,8
+5a81732d52f64e81f1f83e8fd3514251227efbc7,query_both_ends,4,"The dataset used for this study is an annotated Twitter dataset constructed based on a hierarchical model of depression-related symptoms. This dataset contains 9,473 annotations for 9,300 tweets, where each tweet is annotated as either ""no evidence of depression"" or ""evidence of depression,"" and if evidence",0,0.3729,7
+78536da059b884d6ad04680baeb894895458055c,combined,1,"Based on the provided documents, there isn't a specific baseline mentioned for the speculation detection and scope resolution task. However, we can infer some information about the performance benchmarks:
+
+1. **Single Dataset Training Baseline**: The document mentions that when training on a single dataset, the models achieved gains such as:
+   -",0,0.0308,7
+4944cd597b836b62616a4e37c045ce48de8c82ca,combined,1,"The transfer learning tasks evaluated in the provided documents include:
+
+1. **Movie Review Sentiment Prediction (MR)**: Predicting sentiment on a five-star scale.
+2. **Customer Product Review Sentiment Prediction (CR)**: Predicting sentiment for customer product reviews.
+3. **Subjectivity Prediction (SUBJ)**:",1,0.3301,7
+5913930ce597513299e4b630df5e5153f3618038,combined,2,"The adaptively sparse Transformer model improves interpretability compared to softmax transformers through several key mechanisms:
+
+1. **Flexible Sparsity Patterns**: Unlike softmax transformers where all attention heads assign non-zero weights to all context words, the adaptively sparse Transformer allows attention heads to dynamically adjust their sparsity based on the context. This means that",0,0.1587,7
+cd32a38e0f33b137ab590e1677e8fb073724df7f,combined,2,"Based on the information provided in the documents, the paper does not explicitly mention exploring any specific languages. The focus appears to be on developing methods for generating artificial writing errors and using those errors to improve automated error detection systems. The datasets mentioned include the FCE (Finnish Corpus of English) and CoNLL",1,0.0417,7
+660284b0a21fe3801e64dc9e0e51da5400223fe3,combined,2,"This approach, known as GM$\_$KL (Gaussian Mixture using KL Divergence), compares favorably to other word sense disambiguation (WSD) approaches that employ word embeddings. Specifically, the GM$\_$KL model demonstrates superior performance across benchmark datasets for both word similarity and entailment tasks.",0,0.1154,7
+fff5c24dca92bc7d5435a2600e6764f039551787,combined,1,"The StackExchange dataset was collected by building a new benchmark based on the public StackExchange data. Specifically, questions with titles were used as source texts, and user-assigned tags were used as target keyphrases. However, the dataset presents some challenges compared to other datasets like KP20k and Krapivin",0,0.1786,8
+b1cf5739467ba90059add58d11b73d075a11ec86,combined,7,"Based on the information provided in the documents, there is no explicit mention of whether the results are reported only in English. The documents discuss the development and use of NeuronBlocks, a toolkit for NLP tasks, but do not specify the language in which results are reported. Therefore, we cannot definitively conclude that results",0,0.0,8
+ee417fea65f9b1029455797671da0840c8c1abbe,combined,4,"Based on the provided documents, it does not appear that they use off-the-shelf NLP systems to build their assistant. Instead, the documents suggest that the assistant employs custom-built NLP systems and components, particularly focusing on deep learning and transfer learning techniques. Here’s a breakdown of the relevant points:
+
+1. **",0,0.0,7
+52f9cd05d8312ae3c7a43689804bac63f7cac34b,combined,7,"Based on the provided documents, there is no direct statement from the authors indicating that humans' robustness to noise is due to their general knowledge. The documents focus on integrating general knowledge into machine reading comprehension models to improve their performance and robustness to noise. They do not explicitly hypothesize that humans' robustness to noise",0,0.0,8
+bc730e4d964b6a66656078e2da130310142ab641,combined,1,"Based on the provided documents, the type of classifiers used in the described approach are probabilistic models. Specifically, the document mentions a probabilistic model that infers keyword expectations and trains the target model simultaneously. This model is further detailed in the ""Unified Probabilistic Model"" section, where it is stated that the parameters",1,0.087,7
+b8d0e4e0e820753ffc107c1847fe1dfd48883989,combined,4,"Based on the provided documents, it appears that the approach described uses adjacent entity mentions but also extends beyond just adjacent mentions. Specifically, the documents discuss the use of ""adjacent mentions"" and ""global information"" alongside ""local contexts."" This suggests that while the primary focus is on adjacent mentions, the system also incorporates more",0,0.1071,7
+dfca00be3284cc555a6a4eac4831471fb1f5875b,combined,2,"The testing dataset for the described work consists of around 15 samples per term-sense pair. Specifically, the document mentions that ""For some rare term-sense pairs, we failed to find samples from MIMIC-III. The annotators then searched these senses via PubMed data source manually, aiming to find clinical",0,0.2222,8
+7b4fb6da74e6bd1baea556788a02969134cf0800,combined,7,"Based on the provided documents, there is no explicit mention of training the model starting from a checkpoint. The documents discuss various aspects of pre-training models like BERT, but do not specify any details about initializing the model from a previously saved checkpoint. Therefore, without additional information, we cannot definitively state whether the model is",1,0.0408,8
+41b70699514703820435b00efbc3aac4dd67560a,combined,5,"Based on the provided documents, the dataset described is primarily about divorce proceedings, which fall under the civil field. The document mentions that the dataset is built specifically for evaluating judgment prediction in divorce proceedings, noting that these proceedings often involve multiple types of pleas such as seeking divorce, custody of children, compensation, and maintenance.",1,0.0392,8
+7f207549c75f5c4388efc15ed28822672b845663,combined,2,"Training SBERT involves fine-tuning it on a dataset, and the document provides specific details about the training process and time required. According to the information provided, training SBERT on the combination of the SNLI and Multi-Genre NLI datasets for one epoch takes less than 20 minutes. This training is done",1,0.087,7
+b6f15fb6279b82e34a5bf4828b7b5ddabfdf1d54,combined,4,"Based on the information provided in the documents, the authors compare their approaches with several multilingual translation methods:
+
+1. **Pivoting**: This involves translating the source text to a pivot language and then translating it again from the pivot language to the target language. The document mentions that their approaches consistently outperform pivoting,",0,0.0417,7
+d9412dda3279729e95fcb35cbed09e61577a896e,combined,6,"Based on the provided search results, specific evaluation metrics are not explicitly listed. However, the document mentions that the proposed model, AutoJudge, is evaluated on a dataset related to divorce proceedings. The evaluation includes comparing the model's performance against various baselines and other state-of-the-art models under different frameworks, such as classification",0,0.04,8
+ceb767e33fde4b927e730f893db5ece947ffb0d8,combined,7,"They labeled topics in the history of present illness (HPI) notes. Specifically, the topics included:
+
+- Demographics
+- Diagnosis history
+- Symptoms/signs
+
+This classification allowed for the development of a classifier to automatically label the topics within the HPI notes, which can then be used to create topic-specific evaluation",0,0.1455,7
+6ecb69360449bb9915ac73c0a816c8ac479cbbfc,combined,7,"Based on the provided search results, Macaw supports multiple modalities of interaction. Specifically, the document mentions that Macaw can support multi-modal and mixed-initiative interactions. Additionally, it states that Macaw can handle inputs and outputs in various forms including text, speech, links, lists of options, and images.",0,0.0816,7
+0a5ffe4697913a57fda1fd5a188cd5ed59bdc5c7,combined,1,"The languages explored in the studies discussed are:
+
+1. Bulgarian
+2. Croatian
+3. Czech
+4. Danish
+5. English
+6. French
+7. German
+8. Indonesian
+9. Italian
+10. Norwegian
+11. Persian
+12. Polish
+13. Portuguese",1,0.5417,7
+ee2c9bc24d70daa0c87e38e0558e09ab97feb4f2,combined,4,"Based on the information provided in the documents, it does not explicitly state that active learning is used to create the dataset. Instead, the process described involves crowdsourced workers from platforms like Mechanical Turk who are asked to write hypotheses corresponding to given labels (e.g., entailment, contradiction, or neutral). These hypotheses are then",0,0.0,7
+0602a974a879e6eae223cdf048410b5a0111665e,combined,5,"Based on the provided search results, the approach described in the document (AEM - Adversarial-neural Event Model) compares itself against several baseline approaches for open-domain event extraction. Specifically, the document mentions three baseline models that are chosen as a comparison:
+
+1. **K-means**: A well-known data clustering",1,0.05,8
+b14217978ad9c3c9b6b1ce393b1b5c6e7f49ecab,combined,5,"Based on the information provided in the documents, the conflict method is tested primarily on the Quora Duplicate Question Pair Detection task. Specifically:
+
+1. **Task 1: Quora Duplicate Question Pair Detection**
+   - The dataset includes pairs of questions labeled as 1 or 0 depending on whether a pair is duplicate or",1,0.3273,8
+867290103f762e1ddfa6f2ea30dd0a327f595182,combined,3,"Based on the information provided in the documents, there is no explicit mention of specific Chinese datasets being used in the experiments described. The text discusses various aspects of grammar induction and neural PCFGs, including performance on English and Chinese datasets, but does not specify which Chinese datasets were utilized in the experiments. Therefore, it is",0,0.0909,7
+5cc2daca2a84ddccba9cdd9449e51bb3f64b3dde,combined,2,"Based on the information provided in the documents, there is no explicit mention of specific models used for the baseline of the three NLP tasks: speech recognition, speech synthesis, and machine translation. The documents describe the creation of a large corpus in Mapudungun and provide baseline results for these tasks, but they do not",0,0.2432,7
+9176d2ba1c638cdec334971c4c7f1bb959495a8e,combined,5,"Based on the provided documents, there are multiple source and target domains mentioned:
+
+1. **Cross-Domain Sentiment Classification**:
+   - **Source Domain**: The document mentions a source domain where sufficient labeled data exists.
+   - **Target Domain**: The target domain is where the sentiment classifier needs to be generalized, typically",0,0.2687,7
+a712718e6596ba946f29a99838d82f95b9ebb1ce,combined,8,"When sentence representation is enhanced with topic information, improvements in small-scale unbalanced datasets are significant. According to the provided document, combining a neural topic-attention model with ELMo (a pre-trained word representation model) leads to substantial enhancements in performance metrics. Specifically, the document mentions that the combination of ELMo",0,0.1875,8
+d46c0ea1ba68c649cc64d2ebb6af20202a74a3c7,combined,4,Clipping negative PMI (Negative PMI or \(\mathit{\texttt{-}PMI}\)) at zero is a common practice in natural language processing (NLP) to handle the issue of \(\mathit{PMI}\) going to negative infinity when word-context pairs do not appear in the,0,0.0455,7
+e35c2fa99d5c84d8cb5d83fca2b434dcd83f3851,combined,7,"Based on the provided documents, the dataset was obtained through the following steps:
+
+1. **Non-factual Accounts**: They relied on a list of 180 Twitter accounts from Document [7], which were annotated in previous works. These accounts were selected because they were labeled as suspicious and categorized under fake news types such",0,0.3,7
+8b0abc1907c2bf3e0256f8cf85e0ba66a839bd92,combined,4,"Based on the provided documents, none of the pipeline components mentioned are explicitly stated to be based on deep learning models. The documents describe various stages of a pipeline for processing Portuguese texts, including parts-of-speech tagging, named entity recognition, dependency parsing, semantic role labeling, subject-verb-object triple extraction, and lexicon",0,0.0,7
+1b1a30e9e68a9ae76af467e60cefb180d135e285,combined,7,"Based on the information provided in the documents, the dataset created for this project consists of 353 conversations from 40 speakers. However, the exact size of the created dataset in terms of individual dialogue samples is not explicitly stated. The documents describe three evaluation sets:
+
+1. **Base Set**: 1,",0,0.1818,7
+2dbf6fe095cd879a9bf40f110b7b72c8bdde9475,combined,4,"The hierarchical modelling approach used in the described method is based on **tied group-specific embedding representations through a global embedding**. Specifically, the hierarchical embedding structure ties the individual group-specific embedding vectors together, sharing statistical strength among them. This is achieved by introducing a set of global embedding vectors and imposing a hierarchical structure that applies",0,0.25,7
+1522ccedbb1f668958f24cca070f640274bc2549,combined,6,"The proposed evaluation for this task involves a combination of Likert-scale scoring and pairwise comparisons. Specifically:
+
+1. **Likert-Scale Scoring**: Workers are asked to assign a score to each proposition on a Likert scale. The average score from 5 workers is used as an estimate of the proposition's importance.",0,0.0364,7
+127d5ddfabec5c58832e5865cbd8ed0978c25a13,combined,5,"Based on the provided documents, the term ""word-level baseline"" refers to a model that uses words as the basic units of language and assigns independent vectors to each word type. In the context of the research described, the word-level baseline is likely a traditional Neural Network Language Model (NNLM) that treats words as the",0,0.1967,7
+f5e6f43454332e0521a778db0b769481e23e7682,combined,1,"Based on the provided documents, pivot-based baselines refer to methods that utilize a high-resource pivot language to facilitate translation between two less-resourced languages. These baselines typically involve translating the source language to the pivot language and then translating the pivot language to the target language. Examples include:
+
+1. **Pivoting**:",1,0.2456,7
+0ab3df10f0b7203e859e9b62ffa7d6d79ffbbe50,combined,1,"Based on the information provided in the documents, the evaluation metric used for the language identification (LID) algorithms appears to be classification accuracy. Specifically, the document mentions:
+
+""The average classification accuracy results are summarised in Table TABREF9. The accuracies reported are for classifying a piece of text by its specific language",1,0.1304,7
+7ab9c0b4ceca1c142ff068f85015a249b14282d0,combined,4,"Based on the provided documents, both GlossBERT and GlossBERT(Sent-CLS) models incorporate WordNet into the model. Specifically:
+
+1. **GlossBERT**: This model constructs context-gloss pairs from all possible senses of the target word in WordNet. It treats the WSD task as a sentence-pair",0,0.5357,7
+f94b53db307685d572aefad52cd55f53d23769c2,combined,1,"To calculate variance from model outputs, one approach involves using the concept of Expected Gradient Length (EGL), as discussed in various documents. The key idea behind EGL is to identify instances that result in large changes in model parameters, thereby indicating higher informativeness. Here’s a step-by-step explanation based on the information provided:",0,0.2,7
+cb6a8c642575d3577d1840ca2f4cd2cc2c3397c5,combined,1,"Based on the provided documents, it appears that pretrained embeddings are used in the model. Specifically, the document mentions that ""We initialized the embeddings of these words with 300 dimensional Glove embeddings BIBREF31."" GloVe (Global Vectors for Word Representation) is a popular method for pretraining word",0,0.0,7
+06cc8fcafc0880cf69a2514bb7341642b9833041,combined,5,"Based on the information provided in the documents, there isn't a specific mention of the exact size of the real-world civil case dataset used in the research. The documents discuss the construction and evaluation of a dataset for experiments but do not provide details about its size. They do mention that the dataset is intended to be a real",0,0.0392,8
+cb77d6a74065cb05318faf57e7ceca05e126a80d,combined,4,"Based on the information provided in the documents, the term ""baseline"" refers to a reference point or starting point against which new methods or models are compared. Specifically:
+
+1. **Model Evaluation**: In the context of the document, the baseline is used to evaluate the performance of various models. For instance, in the evaluation",0,0.0,7
+4ac2c3c259024d7cd8e449600b499f93332dab60,combined,6,"Based on the provided documents, there is no explicit statement that the results are reported only on English data. The documents discuss event detection on Twitter microposts, which are typically in English. However, the text does not explicitly mention whether the results are reported exclusively for English data. 
+
+Given the context, it seems",0,0.0,8
+e8f969ffd637b82d04d3be28c51f0f3ca6b3883e,combined,7,"Based on the provided search results, the evaluation methods used in the study include:
+
+1. **ROGUE (Recall-Oriented Understudy for Gisting Evaluation)**:
+   - ROGUE is used to evaluate the quality of the generated summaries. It measures the similarity between the reference summaries and the generated ones",0,0.1333,7
+79413ff5d98957c31866f22179283902650b5bb6,combined,4,"Based on the provided documents, the dataset used for evaluating the tag recommendation approaches appears to be a third set of e-book annotations, specifically Amazon review keywords. 
+
+The documents state:
+
+- ""For evaluation, we use a third set of e-book annotations, namely Amazon review keywords.""
+- ""As described in Section SECREF",0,0.1818,7
+6a219d7c58451842aa5d6819a7cdf51c55e9fc0f,combined,4,"The CoVoST corpus covers multiple domains, as indicated in the document. Specifically, it includes:
+
+- 11 languages into English.
+- Over 11,000 speakers.
+- Over 60 accents.
+- It encompasses a diverse range of languages including French, German, Dutch, Russian, Spanish",0,0.0976,7
+f85f2a532e7e700d9f8f9c09cd08d4e47b87bdd3,combined,4,"The goal of investigating NLP gender bias specifically in the news broadcast domain and the Anchor role is to understand and mitigate the impact of gender disparities on automated speech recognition (ASR) performance. Specifically, the investigation aims to:
+
+1. **Identify Gender Disparities**: Determine the extent to which women are underrepresented",0,0.2353,7
+2c59528b6bc5b5dc28a7b69b33594b274908cca6,combined,1,"A semicharacter architecture refers to a type of neural network model designed to handle misspelled words in text. Specifically, the document describes a semi-character Recurrent Neural Network (scRNN) architecture, which processes sentences containing misspelled words. 
+
+In this architecture, each input word is represented by concaten",0,0.2222,8
+de3b1145cb4111ea2d4e113f816b537d052d9814,combined,5,"Based on the provided documents, there isn't a clear baseline method explicitly defined or compared against. However, several baseline approaches are mentioned:
+
+1. **Lexicon-Based Features**: Some studies use traditional lexicon-based features like Bag-of-Words (BOW) or lexicon features (e.g., LIWC, MP",0,0.0,7
+56b034c303983b2e276ed6518d6b080f7b8abe6a,combined,1,"The datasets used in the experiments include:
+
+1. **FSD Dataset**: A social media dataset containing 2,453 tweets annotated with 20 events, derived from 2,499 tweets after filtering out events mentioned in less than 15 tweets.
+   
+2. **Twitter Dataset**: A",1,0.2439,7
+23e16c1173b7def2c5cb56053b57047c9971e3bb,combined,3,"Based on the provided document, the state-of-the-art deep neural network used in this research is an LSTM (Long Short-Term Memory) model. Specifically, the document states:
+
+""We choose an LSTM module for the CWS task. Raw input Chinese text is converted from characters to vectors with character-positional input embeddings pre",0,0.0889,8
+e48e750743aef36529fbea4328b8253dbe928b4d,combined,5,"Based on the provided documents, the dataset used for the Emotion Intensity Estimation task in the WASSA-2017 Shared Task appears to be a custom dataset created specifically for this competition. The documents do not explicitly state the exact name of the dataset, but they do mention that the system uses various",0,0.25,8
+d98847340e46ffe381992f1a594e75d3fb8d385e,combined,7,"Based on the provided documents, the machine learning and deep learning methods used for Recognizing Question Entailment (RQE) include:
+
+1. **Logistic Regression**: This method was found to perform well across various datasets, achieving high accuracies on different benchmarks.
+   - Example: Logistic Regression trained on the clinical-R",1,0.0909,7
+8f16dc7d7be0d284069841e456ebb2c69575b32b,combined,7,"Based on the provided documents, the baseline used in the experiments appears to be **F-th**. This is indicated in the following sentence from Document [6]:
+
+""As none of the existing KBC methods can solve the OKBC problem, we choose various versions of LiLi as baselines.""
+
+Here, ""F-th""",1,0.2642,7
+7d2f812cb345bb3ab91eb8cbbdeefd4b58f65569,combined,4,"Based on the provided documents, the two pairs of ERPs from the literature that benefit from joint training are:
+
+1. **LAN+P600**
+2. **ELAN+P600**
+
+These findings are suggested by Document [1], which states, ""We have shown that ERP components can be",0,0.1067,7
+f2155dc4aeab86bf31a838c8ff388c85440fce6e,combined,1,"Based on the provided documents, the method incorporating shallow syntactic features (mSynC) does not appear to help in improving the sentiment classification task. Specifically:
+
+1. The document states that ""chunk features are slightly harmful on average (but variance is high)"" for sentiment classification.
+2. It further notes that ""m",0,0.0,7
+9da1e124d28b488b0d94998d32aa2fa8a5ebec51,combined,1,"Previous state-of-the-art results for Named Entity Recognition (NER) in Chinese social media text, particularly on the Sina Weibo dataset, were achieved with methods that utilized LSTM-based models for Chinese word segmentation and CRF models for Named Entity Recognition (NER). According to the document, the integration of a boundary assembling step",0,0.1261,8
+81588e0e207303c2867c896f3911a54a1ef7c874,combined,2,"The datasets used in the experiments consist of two subsets: Friends and EmotionPush. 
+
+- **Friends**: This dataset originates from the scripts of the Friends TV sitcom. Each dialogue is annotated by five annotators on a crowd-sourcing platform (Amazon Mechanical Turk) based on the textual content alone. The annotations are limited",1,0.1333,7
+5daeb8d4d6f3b8543ec6309a7a35523e160437eb,combined,1,"Based on the information provided in the documents, the tweets are in English. Specifically, the document discusses a dataset called OLID, which consists of tweets annotated for offensive content using a fine-grained three-layer annotation scheme. The abstract mentions that ""we complied the Offensive Language Identification Dataset (OLID), a new dataset with tweets",1,0.0455,7
+1ed49a8c07ef0ac15cfa6b7decbde6604decbd5b,combined,1,"Based on the provided documents, the approach described achieves state-of-the-art results on the Multi30K dataset. Specifically, the document states:
+
+""In this setting (RND), we simulate erroneous source words by randomly dropping source content words. We build and test our MMT models on the Multi30K dataset B",0,0.0465,7
+2c78993524ca62bf1f525b60f2220a374d0e3535,combined,2,"Based on the provided documents, there isn't a direct mention of specific datasets' sources. However, the documents discuss various aspects related to clustering news articles and other types of documents, including:
+
+1. **Timestamp Features**: These features are mentioned as being crucial for clustering news articles. They are derived from timestamps associated with documents",0,0.037,8
+f428618ca9c017e0c9c2a23515dab30a7660f65f,combined,6,"The document compares several machine learning based approaches for Bengali question classification. Specifically, it discusses and compares the following classifiers:
+
+1. **Stochastic Gradient Descent (SGD)**
+2. **Naive Bayes Classifier (NBC)**
+3. **Support Vector Machine (SVM)**
+4. **Gradient",1,0.4516,7
+d201b9992809142fe59ae74508bc576f8ca538ff,combined,4,"Based on the provided documents, there is no clear indication that the graph representations mentioned are supervised. The documents discuss various methods for representing and encoding graph-structured data, particularly in the context of medical and healthcare applications like Electronic Health Records (EHRs). 
+
+For example, the documents mention Graph Neural Networks (GNN",0,0.1818,7
+26327ccebc620a73ba37a95aabe968864e3392b2,combined,4,"Based on the provided documents, the aspects of conversation flow that researchers look at include:
+
+1. **Discussion Points Adoption**: The extent to which debaters adopt discussion points introduced by their opponents during the discussion phase. Winners are observed to adopt more discussion points introduced by their opponents than losers.
+
+2. **Self-Coverage",0,0.1724,7
+bc84c5a58c57038910f7720d7a784560054d3e1a,combined,5,"The corpus, CoVoST, includes speech data from 11 languages translated into English. These languages are:
+
+1. French (Fr)
+2. German (De)
+3. Dutch (Nl)
+4. Russian (Ru)
+5. Spanish (Es)
+6. Italian (It)
+7. Turkish (",0,0.4561,7
+b0d66760829f111b8fad0bd81ca331ddd943ef41,combined,4,"Based on the provided documents, there is no explicit mention of future work plans. The documents primarily discuss the current research on generating sensational headlines using reinforcement learning and summarization techniques. They detail the models, training methods, and evaluation metrics used, but do not provide any information about future research directions or planned work.",0,0.1892,7
+bd5bd1765362c2d972a762ca12675108754aa437,combined,1,"Based on the provided documents, the paragraph-level neural network model significantly improves upon state-of-the-art performance in implicit discourse relation recognition. Specifically:
+
+1. **Improvement Over Baseline**: The basic model, which already outperformed previous systems, further improved classification performance on the first three implicit relations. For the contingency relation",0,0.2716,8
+b3d01ac226ee979e188a4141877a6d2a5482de98,combined,4,"Based on the provided documents, non-expert annotators have successfully found weaknesses in current state-of-the-art NLI models through an adversarial process. Specifically:
+
+1. **Adversarial Nature**: Non-expert annotators were employed to act as adversaries, encouraging them to find vulnerabilities that could fool the model into predicting",0,0.2029,7
+2eb9280d72cde9de3aabbed993009a98a5fe0990,combined,7,"Based on the information provided in the search results, the dataset contains approximately 13,939 questions. Of these, 3,827 questions require commonsense knowledge, which represents about 27.4% of the total dataset. The dataset is split into training, development, and test sets",1,0.0556,7
+8c852fc29bda014d28c3ee5b5a7e449ab9152d35,combined,3,"In the experiment described, the following models were used:
+
+1. **CNN System**: Achieved higher performance compared to the BiLSTM, with a macro-F1 score of 0.69.
+2. **BiLSTM Model**: Adapted from the sentiment analysis system of SentimentSystem by Rasooli",0,0.093,7
+22ccee453e37536ddb0c1c1d17b0dbac04c6c607,combined,1,"Based on the information provided in the documents, the team translated the data from English to Spanish. Specifically, they translated the datasets into Spanish, where the English tweets were converted to Spanish before being added to their original training set. No mention is made of translating the data into any other languages.",1,0.0435,7
+74e866137b3452ec50fb6feaf5753c8637459e62,combined,2,"Based on the information provided in the documents, the manual Pyramid scores used in this study are derived from the semi-manual Pyramid evaluation framework. Specifically:
+
+1. **Pyramid Scoring Framework**: The content units in the gold human-written summaries are organized in a pyramid structure, where higher tiers indicate higher importance.
+   
+2",0,0.1277,7
+fd753ab5177d7bd27db0e0afc12411876ee607df,combined,1,The baseline for the task was a very simple logistic regression classifier. This classifier represented the input instances with a single feature: the length of the sentence. The performance of this baseline system on the sentence-level classification (SLC) task is detailed in Tables TABREF33 and TABREF34.,0,0.5,7
+88bf368491f9613767f696f84b4bb1f5a7d7cb48,combined,2,"Based on the provided documents, both professional translation and machine translation can introduce artifacts that affect cross-lingual models. Specifically:
+
+1. **Professional Translation**: The documents mention that datasets for multilingual benchmarks are often created through professional translation services. However, these translations can introduce subtle artifacts that impact the performance of cross-ling",0,0.0,7
+aa6d956c2860f58fc9baea74c353c9d985b05605,combined,7,"Based on the information provided in the documents, the evaluation metric used for the summarization task was the ROUGE (Recall-Oriented Understudy for Gisting Evaluation) unigram score. Specifically, the evaluation of the auto-generated summaries using the ILP-based approach was compared with the corresponding manual summaries from a dataset",1,0.1463,7
+54830abe73fef4e629a36866ceeeca10214bd2c8,combined,1,"Based on the provided documents, the authors utilized LDA (Latent Dirichlet Allocation) and Gibbs sampling to evaluate ISWC (International Semantic Web Conference) and WWW (World Wide Web Conference) publications. Specifically, they applied these methods to assess the articles from these conferences available on the DBLP website.
+
+The process",0,0.3607,7
+f0b1d8c0a44dbe8d444a5dbe2d9c3d51e048a6f6,combined,5,"Based on the information provided in the documents, the proposed model, ALOHA, shows significant improvements over the baselines in terms of dialogue retrieval performance. Specifically, the document mentions several key metrics indicating ALOHA's superior performance:
+
+1. **Human Evaluation Scores**: 
+   - ALOHA is shown to have",0,0.0303,7
+43eecc576348411b0634611c81589f618cd4fddf,combined,3,"Based on the provided document, the GAN models used as baselines to compare against ARAML included:
+
+1. **MLE (Maximum Likelihood Estimation)**: A RNN model trained with MLE objective.
+2. **SeqGAN**: The first text GAN model that updates the generator with policy gradient based on",1,0.0851,8
+3cd185b7adc835e1c4449eff81222f5fc15c8500,combined,5,"To detect spammers, particularly ""smart"" spammers who mimic legitimate users, the approach described in the provided documents involves leveraging a topic model, specifically the Latent Dirichlet Allocation (LDA) model. Here’s how the process works:
+
+1. **Data Collection**: The researchers collected a dataset of 8",0,0.1224,8
+e2e977d7222654ee8d983fd8ba63b930e9a5a691,combined,5,"Based on the provided documents, the variant of the recurrent neural network (RNN) they use is the **connectionist bi-directional RNN** (CBRNN).
+
+Specifically, the document states:
+""Furthermore, we present connectionist bi-directional RNN models which are especially suited for sentence classification tasks since",0,0.0526,8
+fde700d5134a9ae8f7579bea1f1b75f34d7c1c4c,combined,2,"The speech was collected through an Android application that was installed on the devices of the respondents. Each respondent recorded several phrases in different sessions via this application. The Android application conducted various checks on each utterance; if it passed all the checks, the respondent was directed to record the next phrase. This process ensured that only properly",1,0.2069,7
+c88a846197b72d25e04ec55f00ee3e72f655504c,combined,4,"They use the newly released UN General Debate Corpus (UNGD) for their dataset. This dataset contains every country statement in the UN General Debate from 1970 to 2014, providing the first dataset of textual output from states recorded at regular time-series intervals and including a sample of all countries that",0,0.1786,7
+4907096cf16d506937e592c50ae63b642da49052,combined,2,"The authors provide examples illustrating the challenges posed by the context-dependent nature of online aggression. They highlight how a single tweet can be interpreted differently depending on the context in which it appears. Here are two examples given in the document:
+
+1. **Example (1)**: ""I hate when I'm sitting in front of the",0,0.0364,7
+c8541ff10c4e0c8e9eb37d9d7ea408d1914019a9,combined,1,"Based on the information provided in the documents, several datasets are commonly used for South African languages Language Identification (LID):
+
+1. **DSL 2015 & DSL 2017 Shared Tasks Datasets**:
+   - These datasets consist of text sentences labeled by language. They cover 14 languages",1,0.2041,7
+c17b609b0b090d7e8f99de1445be04f8f66367d4,combined,4,"Based on the information provided in the documents, there isn't a specific Rouge score mentioned for any particular model or dataset. The documents discuss various aspects of summarization models, including experimental setups, datasets, and performance metrics, but they don't provide a direct Rouge score for achieving any specific outcome. 
+
+To accurately determine the",0,0.0741,7
+307e8ab37b67202fe22aedd9a98d9d06aaa169c5,combined,4,"Based on the information provided in the documents, the paper does not explicitly report the performance of a baseline model on South African languages LID. The document describes a new hierarchical naive Bayesian and lexicon-based classifier for short text language identification (LID) of the 11 official South African languages. It compares the proposed",0,0.0,7
+c571deefe93f0a41b60f9886db119947648e967c,combined,5,"Based on the provided documents, several datasets were used in the research:
+
+1. **MIMIC Database**: 
+   - The primary dataset used is the MIMIC (Medical Information Mart for Intensive Care) database, which contains 55,177 discharge summary reports and 4,475",0,0.0,8
+9a8b9ea3176d30da2453cac6e9347737c729a538,combined,7,"Based on the experiments described in the provided documents, the performance results for the entity tagging and term matching system are as follows:
+
+- **Hybrid NER Model**:
+  - **Synthesized Queries**: Achieved a micro-F1 score of 0.995.
+  - **Clinical Notes**: Achieved",0,0.5417,7
+d3093062aebff475b4deab90815004051e802aa6,combined,3,"Based on the provided documents, the baselines mentioned refer to various models used for stance classification on the FBFans dataset. These baselines include:
+
+1. **Majority Class Model**: This model performs well on the neutral (Neu) class due to the dataset being highly biased towards the neutral stance.
+
+2.",0,0.04,7
+b9d07757e2d2c4be41823dd1ea3b9c7f115b5f72,combined,3,"The ancient Chinese dataset comes from a collection of 1.7K bilingual ancient-modern Chinese articles sourced from historical records and writings of the era. Specifically, the data includes texts from about 1000BC to 200BC, as well as articles written by prominent figures of that period. These",0,0.3793,8
+9ecde59ffab3c57ec54591c3c7826a9188b2b270,combined,4,"Based on the provided documents, the analysis of modern MRC gold standards was conducted using a framework proposed to systematically investigate the linguistic features, required reasoning, background knowledge, and factual correctness of these gold standards. The analysis revealed several key findings about the modern MRC gold standards:
+
+1. **Factual Correctness**: The",0,0.0615,7
+18942ab8c365955da3fd8fc901dfb1a3b65c1be1,combined,7,"The hotel reviews in the dataset you're referring to are from the TripAdvisor website. Specifically, the dataset is derived from a set of reviews extracted from TripAdvisor, as mentioned in the provided documents.",1,0.0714,7
+b1bc9ae9d40e7065343c12f860a461c7c730a612,combined,7,"Based on the provided documents, the datasets used in this research include:
+
+1. **ShapeWorld ICE Datasets**: These are synthetic datasets generated within the ShapeWorld framework. They are designed to support model inspections in terms of language construction, visual complexity, and reasoning ability. The authors develop a variety of these datasets, each",0,0.1,7
+bd419f4094186a5ce74ba6ac1622b24e29e553f4,combined,1,"Based on the information provided in the documents, the baseline models performed reasonably well for the RUN task. Specifically:
+
+1. **Human Performance**: The human performance is presented as an upper bound for the RUN task performance. It's noted that the human performance reaches above 80% accuracy on paragraph-level tasks.
+
+2.",0,0.1132,7
+5f2bade0881c719ab026bc2e2962e2ada96cdb25,combined,4,"Based on the provided documents, it appears that GluonCV/NLP does indeed involve experimentation with the toolkits. Here's how we can deduce this:
+
+1. **Modular APIs**: The document mentions that GluonCV/NLP provides modular APIs that allow users to customize their model design, training,",0,0.0,6
+9a05a5f4351db75da371f7ac12eb0b03607c4b87,combined,4,"Based on the information provided in the documents, the datasets they experimented with include:
+
+1. **Europarl**: This dataset is mentioned in the context of evaluating their approach on zero-shot translation tasks. They report results on this dataset in Tables TABREF19 and TABREF26.
+
+2. **MultiUN**:",1,0.0952,7
+dac087e1328e65ca08f66d8b5307d6624bf3943f,combined,5,"Based on the provided document, the paper does not introduce an unsupervised approach to spam detection. Instead, it utilizes the Latent Dirichlet Allocation (LDA) model, which is described as a topic model. Topic models like LDA are typically used for unsupervised learning tasks, where the model learns",0,0.0,8
+b9d168da5321a7d7b812c52bb102a05210fe45bd,combined,3,"Based on the provided search results, there is no explicit mention of attention mechanisms in the model architecture described. The model uses an encoder-decoder architecture over character sequences, with a focus on encoding the entire context rather than specific parts of the context. The key aspects highlighted are:
+
+1. **Wide Context Window**: The model",0,0.0,7
+9a9d225f9ac35ed35ea02f554f6056af3b42471d,combined,1,"Based on the provided documents, the textual patterns extracted are short transformation patterns in the form of (incorrect phrase, correct phrase). These patterns are derived from an annotated corpus and are used to identify specific transformations or errors within sentences. Here's a breakdown of how these patterns are extracted:
+
+1. **Corpus Alignment**: Original",0,0.1091,8
+d64383e39357bd4177b49c02eb48e12ba7ffd4fb,combined,3,"Based on the information provided in the documents, KAR is described as an end-to-end Machine Reading Comprehension (MRC) model. Specifically, it is referred to as ""Knowledge Aided Reader,"" indicating that it integrates general knowledge into its architecture to enhance its performance. The key features of KAR include:",0,0.0,8
+5a81732d52f64e81f1f83e8fd3514251227efbc7,combined,4,"The dataset used for this study is an annotated Twitter dataset constructed based on a hierarchical model of depression-related symptoms. This dataset contains 9,473 annotations for 9,300 tweets, where each tweet is annotated as either no evidence of depression or evidence of depression, and if evidence of depression, it",0,0.3548,7
