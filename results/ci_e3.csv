@@ -1,0 +1,8 @@
+stat,n_questions,value,ci_low,ci_high
+combined,100,0.25,0.17,0.34
+default,100,0.31,0.22,0.4
+edge_order,100,0.3,0.21,0.39
+query_both_ends,100,0.28,0.19,0.37
+combined - default,100,-0.06,-0.12,0.0
+edge_order - default,100,-0.01,-0.07,0.05
+query_both_ends - default,100,-0.03,-0.1,0.04
