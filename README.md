@@ -15,6 +15,7 @@ Builds on Liu et al., *Lost in the Middle: How Language Models Use Long Contexts
 | **E1** | Does the U-shaped position curve appear in our model? (replication, compared with the paper) | Lost in the Middle NQ-Open, 20 documents, 200 questions | `experiments/e1_replicate.py` | `results/e1_litm.csv`, `e1_litm.png` |
 | **E2** | How do chunking strategy and chunk size change position sensitivity? | QASPER (100 questions) | `experiments/e2_chunk_position.py` | `results/e2_qasper.csv` |
 | **E2b** | Which chunker lets retrieval find the evidence? (retrieval only, no LLM) | MultiHop-RAG | `experiments/e2_multihop_recall.py` | `results/e2_multihop_recall.csv` |
+| **E2c** | Does the position effect change with chunk size? 128 / 256 / 512 words | QASPER (100 questions) | `experiments/e2_size_sweep.py` | `results/e2_size_sweep.csv` |
 | **E3** | Do position-aware fixes reduce the drop when the evidence is in the middle? Variants: default, edge order, question at both ends, combined | QASPER (100 questions) | `experiments/e3_fixes.py` | `results/e3_qasper.csv` |
 
 Fixed settings in every experiment: generator **Qwen2.5-3B-Instruct**, greedy decoding; embeddings **BAAI/bge-small-en-v1.5** + FAISS; context budget **~2,000 tokens**; random seed **42**, so every setting sees the same questions.
@@ -49,7 +50,9 @@ src/
   chunkers/          chunking strategies, one shared interface
     fixed.py           fixed-size, optional overlap                          (Jayesh)
     recursive.py       paragraph → sentence → word splitting                 (Guneet)
+    sentence.py        pack whole sentences up to the size limit             (Guneet)
     semantic.py        cut where neighbouring sentences change topic         (Guneet)
+    sentences.py       sentence boundaries with exact offsets (shared)       (Guneet)
     structure.py       one chunk per "## " section, long sections split      (Prateek)
   context_builder.py fill a token budget, place evidence at start/middle/end (Jayesh)
   retrieval.py       bge-small embeddings + FAISS top-k                      (Jayesh)
@@ -101,7 +104,7 @@ Every script saves after each setting and resumes on a re-run. Tests: `python -m
 | Member | Modules | Experiment |
 |---|---|---|
 | Jayesh Jain (M1) | `generator.py`, `retrieval.py`, `context_builder.py`, `chunkers/fixed.py` | E1, SOTA comparison, confidence intervals, report |
-| Guneet Singh (M2) | `chunkers/recursive.py`, `chunkers/semantic.py`, sentence-based variant | Chunk-size sweep |
+| Guneet Singh (M2) | `chunkers/recursive.py`, `chunkers/sentence.py`, `chunkers/semantic.py`, `chunkers/sentences.py` | Chunk-size sweep (`e2_size_sweep.py`) |
 | Prateek Anand (M3) | `chunkers/structure.py`, `ordering.py` | E3 (our contribution) |
 | Harsh Arora (M4) | `data/loaders.py`, `eval.py` | E2 main table, MultiHop-RAG recall |
 
