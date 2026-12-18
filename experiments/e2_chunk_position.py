@@ -31,7 +31,7 @@ import pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "src"))
 
-from chunkers import fixed, recursive, semantic, structure   # noqa: E402
+from chunkers import fixed, recursive, semantic, sentence, structure   # noqa: E402
 from context_builder import build_context                    # noqa: E402
 from data.loaders import load_qasper                         # noqa: E402
 from eval import position_gap, score                         # noqa: E402
@@ -42,11 +42,12 @@ MAX_NEW_TOKENS = 64
 # name -> chunk function. functools.partial fixes extra settings: "fixed_overlap"
 # is the fixed chunker with 50 words of overlap. Chunkers that are not merged
 # yet raise NotImplementedError and are skipped with a message, so this list can
-# name all of them now. Add the sentence-based variant here when it lands.
+# name all of them now.
 CHUNKERS = {
     "fixed": fixed.chunk,
     "fixed_overlap": partial(fixed.chunk, overlap=50),
     "recursive": recursive.chunk,
+    "sentence": sentence.chunk,
     "semantic": semantic.chunk,
     "structure": structure.chunk,
 }
