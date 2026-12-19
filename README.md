@@ -71,7 +71,8 @@ src/
   ordering.py        edge ordering, question at both ends (E3)               (Prateek)
   eval.py            accuracy, token F1, position gap, Recall@k              (Harsh)
 experiments/         one script per experiment; each writes a CSV to results/
-                     (e2_report.py combines E2 parts; bootstrap_ci.py adds confidence intervals)
+                     (e2_report.py combines E2 parts; bootstrap_ci.py adds confidence intervals;
+                     make_figures.py draws the size-sweep and E3 charts)
 results/             CSV outputs, one row per question per setting
 notebooks/           kaggle_setup.ipynb (setup), e2_run.ipynb (E2 runs)
 tests/               pytest tests (offline ones run anywhere; data tests download QASPER/MultiHop-RAG)
@@ -100,7 +101,7 @@ e2.run(n=100)                                     # full run; skips settings alr
 e2b.run()                                         # retrieval only, a few minutes
 e3.run(n=100)
 e1_replicate.run(n=200)                           # needs the Lost in the Middle data in /kaggle/working/litm
-# then, on CPU: python experiments/e2_report.py && python experiments/bootstrap_ci.py
+# then, on CPU: python experiments/e2_report.py && python experiments/bootstrap_ci.py && python experiments/make_figures.py
 ```
 
 Every script saves after each setting and resumes on a re-run. Tests: `python -m pytest -q tests`.
