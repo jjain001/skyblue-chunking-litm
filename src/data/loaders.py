@@ -33,12 +33,6 @@ def _seeded_take(items: list, n: int | None) -> list:
     return items if n is None else items[:n]
 
 
-def load_litm_nq(num_docs: int = 20, gold_position: int = 0, n: int | None = None) -> list[dict]:
-    """Lost in the Middle NQ-Open multi-document QA (github.com/nelson-liu/lost-in-the-middle).
-    Not needed: E1 reads these files directly in experiments/e1_replicate.py."""
-    raise NotImplementedError
-
-
 # ---------------------------------------------------------------- QASPER
 # Questions about NLP papers (Dasigi et al., 2021). The Hugging Face copy
 # (allenai/qasper) is a loading script that datasets>=4 refuses to run, so we
