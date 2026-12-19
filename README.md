@@ -13,34 +13,45 @@ Builds on Liu et al., *Lost in the Middle: How Language Models Use Long Contexts
 | ID | Question | Data | Script | Output |
 |---|---|---|---|---|
 | **E1** | Does the U-shaped position curve appear in our model? (replication, compared with the paper) | Lost in the Middle NQ-Open, 20 documents, 200 questions | `experiments/e1_replicate.py` | `results/e1_litm.csv`, `e1_litm.png` |
-| **E2** | How do chunking strategy and chunk size change position sensitivity? | QASPER (100 questions) | `experiments/e2_chunk_position.py` | `results/e2_qasper.csv` |
+| **E2** | How do chunking strategy and chunk size change position sensitivity? | QASPER (100 questions) | `experiments/e2_chunk_position.py`, `e2_report.py` | `results/e2_qasper_all.csv` (combined from `e2_qasper.csv`, `_part2`, `_part3`), `e2_table.csv`, `e2_accuracy.png` |
 | **E2b** | Which chunker lets retrieval find the evidence? (retrieval only, no LLM) | MultiHop-RAG | `experiments/e2_multihop_recall.py` | `results/e2_multihop_recall.csv` |
 | **E2c** | Does the position effect change with chunk size? 128 / 256 / 512 words | QASPER (100 questions) | `experiments/e2_size_sweep.py` | `results/e2_size_sweep.csv` |
 | **E3** | Do position-aware fixes reduce the drop when the evidence is in the middle? Variants: default, edge order, question at both ends, combined | QASPER (100 questions) | `experiments/e3_fixes.py` | `results/e3_qasper.csv` |
+| **CI** | 95% confidence intervals for every table (paired bootstrap over questions, 10,000 resamples; Wilson for E1) | all of the above | `experiments/bootstrap_ci.py` | `results/ci_*.csv` |
 
 Fixed settings in every experiment: generator **Qwen2.5-3B-Instruct**, greedy decoding; embeddings **BAAI/bge-small-en-v1.5** + FAISS; context budget **~2,000 tokens**; random seed **42**, so every setting sees the same questions.
 
 **Chunk size is counted in words**, not model tokens (about 1.3 tokens per word). E2 and E3 use 200 words; the size sweep uses 128 / 256 / 512 (1,024 would fill the whole budget with one chunk, so position could not vary).
 
-## Results so far
+## Results
+
+Accuracy, the main metric (QASPER F1 stays at ~0.18 for every setting because the model answers in full sentences). Brackets: 95% confidence intervals from `results/ci_*.csv`. **Middle dip** = (start + end) / 2 − middle, in points.
 
 **E1, Lost in the Middle replication (NQ-Open, 20 documents, 200 questions):**
 
 | Gold document position | 1 | 5 | 10 | 15 | 20 | Closed-book |
 |---|---|---|---|---|---|---|
-| Qwen2.5-3B (ours) | 55.0% | 48.5% | 46.0% | 47.0% | 55.0% | 20.5% |
+| Qwen2.5-3B (ours) | 46.5% | 40.0% | 37.0% | 37.5% | 44.0% | 15.5% |
 | GPT-3.5-Turbo (paper) | 75.8% | | 53.8% | | | 56.1% |
 
-The U-shape replicates: a 9-point drop from the edges to the middle.
+The U-shape replicates: middle dip 8.3 points [0.0, 16.5], borderline at n = 200.
 
-**E2, QASPER (100 questions, size 200), accuracy start / middle / end:**
+**E2, QASPER (100 questions, size 200):**
 
-| Chunker | Start | Middle | End |
-|---|---|---|---|
-| fixed | 33% | 31% | 35% |
-| fixed + 50-word overlap | 31% | 26% | 33% |
+| Chunker | Start | Middle | End | Overall | Middle dip |
+|---|---|---|---|---|---|
+| sentence | 40% | 39% | 35% | 38.0% | −1.5 [−7.0, 4.0] |
+| semantic | 39% | 34% | 37% | 36.7% | 4.0 [−1.5, 9.5] |
+| structure | 35% | 36% | 34% | 35.0% | −1.5 [−7.5, 4.5] |
+| recursive | 36% | 33% | 33% | 34.0% | 1.5 [−3.0, 6.5] |
+| fixed | 33% | 31% | 35% | 33.0% | 3.0 [−2.0, 8.0] |
+| fixed + 50-word overlap | 31% | 26% | 33% | 30.0% | 6.0 [0.0, 12.0] |
 
-Recursive, semantic, sentence-based and structure-aware results are added on the final run. Report accuracy first: QASPER F1 stays low (~0.18) because the model answers in full sentences.
+Sentence-based minus fixed, overall: +5.0 points [−0.3, 10.7]. **E2b (MultiHop-RAG, 2,255 questions):** fact recall@5 from 0.292 (semantic) to 0.326 (sentence).
+
+**E2c, size sweep (recursive):** overall 32.3% at 128 words, 34.0% at 200, 33.7% at 256, 34.3% at 512; no middle dip differs from zero.
+
+**E3, ordering fixes (evidence in the middle, fixed chunker):** default 31%, edge order 30% (−1 [−7, 5]), question at both ends 28% (−3 [−10, 4]), combined 25% (−6 [−12, 0]). No fix helps.
 
 ## Repository layout
 
@@ -60,6 +71,7 @@ src/
   ordering.py        edge ordering, question at both ends (E3)               (Prateek)
   eval.py            accuracy, token F1, position gap, Recall@k              (Harsh)
 experiments/         one script per experiment; each writes a CSV to results/
+                     (e2_report.py combines E2 parts; bootstrap_ci.py adds confidence intervals)
 results/             CSV outputs, one row per question per setting
 notebooks/           kaggle_setup.ipynb (setup), e2_run.ipynb (E2 runs)
 tests/               pytest tests (offline ones run anywhere; data tests download QASPER/MultiHop-RAG)
@@ -88,6 +100,7 @@ e2.run(n=100)                                     # full run; skips settings alr
 e2b.run()                                         # retrieval only, a few minutes
 e3.run(n=100)
 e1_replicate.run(n=200)                           # needs the Lost in the Middle data in /kaggle/working/litm
+# then, on CPU: python experiments/e2_report.py && python experiments/bootstrap_ci.py
 ```
 
 Every script saves after each setting and resumes on a re-run. Tests: `python -m pytest -q tests`.

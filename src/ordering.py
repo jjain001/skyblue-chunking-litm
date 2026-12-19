@@ -13,11 +13,6 @@ def edge_order(ranked: list[Chunk]) -> list[Chunk]:
     return front + back[::-1]        # reverse back so that rank 2 comes last
 
 
-def expand_to_parents(ranked: list[Chunk]) -> list[Chunk]:
-    """Replace child chunks with their parents (fewer, larger chunks)."""
-    raise NotImplementedError
-
-
 def query_both_ends(question: str, context: str) -> str:
     """Put the question before the context; generate() already adds it after."""
     return f"Question: {question}\n\n{context}"
