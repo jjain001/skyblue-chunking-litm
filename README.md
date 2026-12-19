@@ -70,7 +70,7 @@ src/
   generator.py       Qwen2.5-3B, greedy answer                               (Jayesh)
   ordering.py        edge ordering, question at both ends (E3)               (Prateek)
   eval.py            accuracy, token F1, position gap, Recall@k              (Harsh)
-experiments/         one script per experiment; each writes a CSV to results/
+experiments/         one script per experiment; each writes a CSV to results/; demo.py runs one question end to end
                      (e2_report.py combines E2 parts; bootstrap_ci.py adds confidence intervals;
                      make_figures.py draws the size-sweep and E3 charts)
 results/             CSV outputs, one row per question per setting
@@ -90,21 +90,38 @@ tests/               pytest tests (offline ones run anywhere; data tests downloa
 
 `Chunk` (in `src/chunkers/base.py`) has `text`, `start`, `end` and `meta`. **Every chunker must give exact character offsets: `doc[c.start:c.end] == c.text`.** E2 finds the evidence chunk from these offsets. A new chunker is added to E2 with one line in `CHUNKERS` in `experiments/e2_chunk_position.py`.
 
-## Running
+## Quick demo: the whole pipeline on one question
 
-On Kaggle (GPU T4, Internet on, `GITHUB_TOKEN` secret attached), clone the repo and add `src/` and `experiments/` to the path, as in `notebooks/kaggle_setup.ipynb`. Then, from a notebook:
+One QASPER question goes through every stage (load, chunk, find the evidence, rank distractors, place the evidence at start / middle / end, generate, score). About 2-3 minutes on a Kaggle T4, most of it loading Qwen:
 
-```python
-import e1_replicate, e2_chunk_position as e2, e2_multihop_recall as e2b, e3_fixes as e3
-e2.run(n=10, out="results/e2_qasper_test.csv")   # quick check first
-e2.run(n=100)                                     # full run; skips settings already in the CSV
-e2b.run()                                         # retrieval only, a few minutes
-e3.run(n=100)
-e1_replicate.run(n=200)                           # needs the Lost in the Middle data in /kaggle/working/litm
-# then, on CPU: python experiments/e2_report.py && python experiments/bootstrap_ci.py && python experiments/make_figures.py
+```bash
+python experiments/demo.py                              # question 0, sentence chunker
+python experiments/demo.py --question 5 --chunker fixed # any of the 100 sample questions, any chunker
+python experiments/demo.py --no-model                   # everything except generation, no GPU needed
 ```
 
-Every script saves after each setting and resumes on a re-run. Tests: `python -m pytest -q tests`.
+It prints the question and gold answers, the chunks, the evidence chunk and its top distractors, then for each position where the evidence landed, the model's answer and its accuracy and F1.
+
+## Reproducing all results
+
+On Kaggle (GPU T4, Internet on, `GITHUB_TOKEN` secret attached), clone the repo and add `src/` and `experiments/` to the path, as in `notebooks/kaggle_setup.ipynb`. Run in this order (times are for a single T4):
+
+| Step | Command | Time | Output |
+|---|---|---|---|
+| 1. Setup | `notebooks/kaggle_setup.ipynb`; for E1 also clone `github.com/nelson-liu/lost-in-the-middle` to `/kaggle/working/litm` | 5 min | |
+| 2. E1 | `e1_replicate.run(n=200)` | ~1.5 h | `results/e1_litm.csv` |
+| 3. E2 | `e2.run(n=100)` (or split chunkers across accounts with `e2.CHUNKERS = {...}` and `out=`) | ~1 h per 2 chunkers | `results/e2_qasper*.csv` |
+| 4. E2b | `e2b.run()` (retrieval only) | minutes | `results/e2_multihop_recall.csv` |
+| 5. E2c | `sweep.run(n=100, chunkers=["recursive"])` | ~1.5 h | `results/e2_size_sweep.csv` |
+| 6. E3 | `e3.run(n=100)` | ~1 h | `results/e3_qasper.csv` |
+| 7. Tables, intervals, figures (CPU) | `python experiments/e2_report.py && python experiments/bootstrap_ci.py && python experiments/make_figures.py` | < 1 min | `e2_table.csv`, `e2_accuracy.png`, `ci_*.csv`, `e2c_size_sweep.png`, `e3_fixes.png` |
+
+```python
+import e1_replicate, e2_chunk_position as e2, e2_multihop_recall as e2b, e2_size_sweep as sweep, e3_fixes as e3
+e2.run(n=10, out="results/e2_qasper_test.csv")   # quick check first
+```
+
+Step 7 needs no GPU: it rebuilds every table, interval and figure from the CSVs already in `results/`. Every script saves after each setting and resumes on a re-run. Tests: `python -m pytest -q tests` (the ones that download QASPER or MultiHop-RAG need internet).
 
 ## Team workflow
 
