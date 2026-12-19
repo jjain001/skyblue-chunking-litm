@@ -15,7 +15,7 @@ Outputs:
     results/ci_e2.csv        accuracy per chunker x position, and each chunker's middle dip
     results/ci_e2_overall.csv each chunker averaged over positions, and its difference from fixed
     results/ci_e2_size.csv   the same for the size sweep (recursive, 128/256/512)
-    results/ci_e3.csv        accuracy per variant, and its difference from default
+    results/ci_e3.csv        accuracy and token F1 per variant, and each difference from default
 
 Run: python experiments/bootstrap_ci.py   (CPU only, under a minute)
 """
@@ -55,9 +55,9 @@ def ci_e1():
     return pd.DataFrame(rows)
 
 
-def paired_matrix(df, group_cols):
+def paired_matrix(df, group_cols, value="acc"):
     """Wide table: one row per question id, one column per setting (tuple of group_cols)."""
-    return df.pivot_table(index="id", columns=group_cols, values="acc", aggfunc="mean").dropna()
+    return df.pivot_table(index="id", columns=group_cols, values=value, aggfunc="mean").dropna()
 
 
 def bootstrap(wide, stat_fn, rng):
@@ -119,17 +119,20 @@ def ci_e2_overall():
 
 def ci_e3():
     df = pd.read_csv(os.path.join(RES, "e3_qasper.csv"))
-    wide = paired_matrix(df, ["variant"])
+    outs = []
+    for value, prefix in [("acc", ""), ("f1", "f1: ")]:
+        wide = paired_matrix(df, ["variant"], value)
 
-    def stats(w):
-        m = w.mean()
-        s = {f"{v}": m[v] for v in w.columns}
-        s.update({f"{v} - default": m[v] - m["default"] for v in w.columns if v != "default"})
-        return pd.Series(s)
+        def stats(w):
+            m = w.mean()
+            s = {f"{prefix}{v}": m[v] for v in w.columns}
+            s.update({f"{prefix}{v} - default": m[v] - m["default"] for v in w.columns if v != "default"})
+            return pd.Series(s)
 
-    out = bootstrap(wide, stats, np.random.default_rng(SEED))
-    out.insert(1, "n_questions", len(wide))
-    return out
+        out = bootstrap(wide, stats, np.random.default_rng(SEED))
+        out.insert(1, "n_questions", len(wide))
+        outs.append(out)
+    return pd.concat(outs, ignore_index=True)
 
 
 def main():
