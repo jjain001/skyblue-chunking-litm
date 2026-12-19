@@ -6,3 +6,10 @@ query_both_ends,100,0.28,0.19,0.37
 combined - default,100,-0.06,-0.12,0.0
 edge_order - default,100,-0.01,-0.07,0.05
 query_both_ends - default,100,-0.03,-0.1,0.04
+f1: combined,100,0.1403,0.1145,0.167
+f1: default,100,0.1861,0.1508,0.2233
+f1: edge_order,100,0.1739,0.1427,0.2056
+f1: query_both_ends,100,0.1487,0.1221,0.1767
+f1: combined - default,100,-0.0458,-0.0662,-0.0271
+f1: edge_order - default,100,-0.0122,-0.0304,0.0051
+f1: query_both_ends - default,100,-0.0374,-0.0584,-0.0177
